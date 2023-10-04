@@ -5,7 +5,9 @@ The documents listed below have been consulted but it doesn't mean that this pro
 ### Transliteration
 * [ISO 843:1997](https://cdn.standards.iteh.ai/samples/5215/ebfdc4425f834833a5fe07c44f2dca79/ISO-843-1997.pdf)
 * [ALA-LC Romanization Tables](https://www.loc.gov/catdir/cpso/romanization/greek.pdf)
-* (fr) [Translittération du grec ](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
+* [Romanization of Greek - Wikipedia](https://en.wikipedia.org/wiki/Romanization_of_Greek)
+* [Ancient Greek transliteration - Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Ancient_Greek_transliteration)
+* (fr) [Translittération du grec - BNF](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
 
 ## Unicode and font considerations
 * [Polytonic Greek: a guide for type designers](https://github.com/irenevlachou/Polytonic-tutorial)
