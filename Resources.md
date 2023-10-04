@@ -1,0 +1,17 @@
+## References for conversion
+The documents listed below have been consulted but it doesn't mean that this project follows their recommendations.
+### Beta code
+* [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf)
+### Transliteration
+* [ISO 843:1997](https://cdn.standards.iteh.ai/samples/5215/ebfdc4425f834833a5fe07c44f2dca79/ISO-843-1997.pdf)
+* [ALA-LC Romanization Tables](https://www.loc.gov/catdir/cpso/romanization/greek.pdf)
+* (fr) [Translittération du grec ](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
+
+## Unicode and font considerations
+* [Polytonic Greek: a guide for type designers](https://github.com/irenevlachou/Polytonic-tutorial)
+* (fr) [HARALAMBOUS Yannis, « Unicode et typographie : un amour impossible », Document numérique, 2002/3-4 (Vol. 6), p. 105-137.](https://www.cairn.info/revue-document-numerique-2002-3-page-105.htm)
+
+## Polytonic greek fonts
+* [Greek Font Society](https://greekfontsociety-gfs.gr/typefaces/20th_21st_century)
+* [Brill Typeface](https://brill.com/page/BrillFont/brill-typeface)
+* (fr) [IFAO](https://www.ifao.egnet.net/publications/outils/polices/)
