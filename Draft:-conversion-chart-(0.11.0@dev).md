@@ -8,7 +8,7 @@ Find below the conversion chart for each available representation of a polytonic
 
 ### Default characters
 
-| Label            | Greek       | Beta code | Transliteration | Modified transliteration (enabled option) |
+| Label            | Greek       | Beta code | Transliteration | Modified translit. (enabled option) |
 | :--------------- | :---------- | :-------- | :-------------- | :---------------------------------------- |
 | Alpha            | `Α` `a`     | `A` `a`   | `A` `a`         |                                           |
 | Beta             | `Β` `b`     | `B` `b`   | `B` `b`         |                                           |
@@ -48,7 +48,7 @@ Find below the conversion chart for each available representation of a polytonic
 
 > Enable additional letters by setting the **`useAdditionalLetters?: additionalLetters | additionalLetters[]`** property from **IConversionOptions**. Note that you can enable all the additional letters at once with `additionalLetters.ALL`.
 
-| Label (`additionalLetters`)   | Greek       | Beta code | Transliteration | Modified transliteration (enabled option) |
+| Label (`additionalLetters`)   | Greek       | Beta code | Transliteration | Modified translit. (enabled option) |
 | :---------------------------- | :---------- | :-------- | :-------------- | :---------------------------------------- |
 | Digamma (`DIGAMMA`)           | `Ϝ` `ϝ`     | `V` `v`   | `W` `w`         |                                           |
 | Yot (`YOT`)                   | `Ϳ` `ϳ`     | `J` `j`   | `J` `j`         |                                           |
