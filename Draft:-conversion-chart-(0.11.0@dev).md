@@ -60,6 +60,15 @@ Find below the conversion chart for each available representation of a polytonic
 #### Examples
 
 ```js
-toGreek('A(/GIOS3', keyType.BETA_CODE, { useAdditionalLetters: additionalLetters.ALL }) // ἍΓΙΟϹ
-toTransliteration('ϛ, ϟ, ϡ', keyType.GREEK, { useAdditionalLetters: [additionalLetters.STIGMA, additionalLetters.KOPPA, additionalLetters.SAMPI] }) // c̄, q, s̄
+toGreek('A(/GIOS3', keyType.BETA_CODE, {
+  useAdditionalLetters: additionalLetters.ALL
+}) // ἍΓΙΟϹ
+
+toTransliteration('ϛ, ϟ, ϡ', keyType.GREEK, {
+  useAdditionalLetters: [
+    additionalLetters.STIGMA,
+    additionalLetters.KOPPA,
+    additionalLetters.SAMPI
+  ]
+}) // c̄, q, s̄
 ```
