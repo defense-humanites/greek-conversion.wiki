@@ -16,7 +16,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Delta            | `Δ` `δ`     | `D` `d`   | `D` `d`         |                                           |
 | Epsilon          | `Ε` `ε`     | `E` `e`   | `E` `e`         |                                           |
 | Zeta             | `Ζ` `ζ`     | `Z` `z`   | `Z` `z`         |                                           |
-| Eta              | `Η` `η`     | `H` `h`   | `Ē` `ē`         | **`Ê` `ê`** `(useCircumflexOnLongVowels)` |
+| Eta              | `Η` `η`     | `H` `h`   | `Ē` `ē`         | **`Ê` `ê`** `(useCxOverMacron)`           |
 | Theta            | `Θ` `θ`     | `Q` `q`   | `Th` `th`       |                                           |
 | Iota             | `Ι` `ι`     | `I` `i`   | `I` `i`         |                                           |
 | Kappa            | `Κ` `κ`     | `K` `k`   | `K` `k`         |                                           |
@@ -33,7 +33,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Phi              | `Φ` `φ`     | `F` `f`   | `Ph` `ph`       |                                           |
 | Chi              | `Χ` `χ`     | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`                  |
 | Psi              | `Ψ` `ψ`     | `Y` `y`   | `Ps` `ps`       |                                           |
-| Omega            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCircumflexOnLongVowels)` |
+| Omega            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`           |
 | Interrogation    | `;`         | `?`       | `?`             |                                           |
 | Ano teleia       | `U+0387 ·`  | `;`       | `;`             |                                           |
 | Smooth breathing | `U+0313 ◌̓ ` | `)`       |                 |                                           |
@@ -53,9 +53,9 @@ Find below the conversion chart for each available representation of a polytonic
 | Digamma (`DIGAMMA`)           | `Ϝ` `ϝ`     | `V` `v`   | `W` `w`         |                                           |
 | Yot (`YOT`)                   | `Ϳ` `ϳ`     | `J` `j`   | `J` `j`         |                                           |
 | Lunate sigma (`LUNATE_SIGMA`) | `Ϲ` `ϲ`     | `S3` `s3` | `C` `c`         |                                           |
-| Stigma (`STIGMA`)             | `Ϛ` `ϛ`     |           | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCircumflexOnLongVowels)` |
+| Stigma (`STIGMA`)             | `Ϛ` `ϛ`     |           | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCxOverMacron)`           |
 | Koppa (`KOPPA`)               | `Ϟ` `ϟ`     |           | `Q` `q`         |                                           |
-| Sampi (`SAMPI`)               | `Ϡ` `ϡ`     |           | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCircumflexOnLongVowels)` |
+| Sampi (`SAMPI`)               | `Ϡ` `ϡ`     |           | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
 
 #### Examples
 
