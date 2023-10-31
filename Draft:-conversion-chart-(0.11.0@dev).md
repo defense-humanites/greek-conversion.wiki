@@ -42,7 +42,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Grave accent     | `U+0300 ◌̀ ` | `\`       | `U+0300 ◌̀ `     |                                           |
 | Tilde            | `U+0342 ◌͂`  | `=`       | `U+0303 ◌̃ `     |                                           |
 | Diaeresis        | `U+0308 ◌̈ ` | `+`       | `U+0308 ◌̈ `     |                                           |
-| Iota subscript   | `U+0345 ◌ͅ`  | `\|`      | `U+0345 ◌ͅ `     |                                           |
+| Iota subscript   | `U+0345 ◌ͅ`  | `\|`      | `U+0327 ◌̧`      |                                           |
 
 ### Additional letters
 
