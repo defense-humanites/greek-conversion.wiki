@@ -48,14 +48,14 @@ Find below the conversion chart for each available representation of a polytonic
 
 > Enable additional letters by setting the **`useAdditionalLetters?: additionalLetters | additionalLetters[]`** property from **IConversionOptions**. Note that you can enable all the additional letters at once with value `additionalLetters.ALL`.
 
-| Label (`additionalLetters`)   | Greek       | Beta code | Transliteration | Modified translit. (enabled option)       |
-| :---------------------------- | :---------- | :-------- | :-------------- | :---------------------------------------- |
-| Digamma (`DIGAMMA`)           | `Ϝ` `ϝ`     | `V` `v`   | `W` `w`         |                                           |
-| Yot (`YOT`)                   | `Ϳ` `ϳ`     | `J` `j`   | `J` `j`         |                                           |
-| Lunate sigma (`LUNATE_SIGMA`) | `Ϲ` `ϲ`     | `S3` `s3` | `C` `c`         |                                           |
-| Stigma (`STIGMA`)             | `Ϛ` `ϛ`     |           | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCxOverMacron)`           |
-| Koppa (`KOPPA`)               | `Ϟ` `ϟ`     |           | `Q` `q`         |                                           |
-| Sampi (`SAMPI`)               | `Ϡ` `ϡ`     |           | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
+| Label (`additionalLetters`)   | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
+| :---------------------------- | :---------- | :--------  | :-------------- | :---------------------------------------- |
+| Digamma (`DIGAMMA`)           | `Ϝ` `ϝ`     | `V` `v`    | `W` `w`         |                                           |
+| Yot (`YOT`)                   | `Ϳ` `ϳ`     | `J` `j`    | `J` `j`         |                                           |
+| Lunate sigma (`LUNATE_SIGMA`) | `Ϲ` `ϲ`     | `S3` `s3`  | `C` `c`         |                                           |
+| Stigma (`STIGMA`)             | `Ϛ` `ϛ`     | `*#2` `#2` | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCxOverMacron)`           |
+| Koppa (`KOPPA`)               | `Ϟ` `ϟ`     | `*#1` `#1` | `Q` `q`         |                                           |
+| Sampi (`SAMPI`)               | `Ϡ` `ϡ`     | `*#5` `#5` | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
 
 #### Examples
 
