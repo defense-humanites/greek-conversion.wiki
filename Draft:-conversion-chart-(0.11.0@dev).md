@@ -1,6 +1,6 @@
 ## Summary
 
-The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** (or *romanized*). Its general philosophy is to follow the institutional guidelines, but as there can be many some conversion options are available to alter the default behavior. While the default *transliterated* representation is mostly inspired by the (fr) [Bibliothèque nationale de France](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)'s guidelines, the *beta code* representation implements a subset of the classical [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf) with modernized writing system[^1].
+The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** (or *romanized*). Its general philosophy is to follow the institutional guidelines, but as there can be many some conversion options are available to alter the default behavior. While the default *transliterated* representation is mostly inspired by the (fr) [Bibliothèque nationale de France](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)'s guidelines, the *beta code* representation implements a subset of the classical [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf) with a modernized writing system[^1].
 
 ## Conversion chart
 
