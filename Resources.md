@@ -11,6 +11,7 @@ The documents listed below have been consulted but it doesn't necessarily mean t
 
 ## Unicode and font considerations
 * [Polytonic Greek: a guide for type designers](https://github.com/irenevlachou/Polytonic-tutorial)
+* [HARALAMBOUS Yannis. Guidelines and Suggested Amendments to the Greek Unicode Tables. Twenty-First International Unicode Conference, Unicode Consortium, May 2002, Dublin, Ireland.](https://hal.science/hal-02112005/document)
 * (fr) [HARALAMBOUS Yannis, « Unicode et typographie : un amour impossible », Document numérique, 2002/3-4 (Vol. 6), p. 105-137.](https://www.cairn.info/revue-document-numerique-2002-3-page-105.htm)
 
 ## Polytonic greek fonts
