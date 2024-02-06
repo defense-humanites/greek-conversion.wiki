@@ -74,4 +74,4 @@ toTransliteration('ϛ, ϟ, ϡ', keyType.GREEK, {
 ```
 ---
 
-[^1]: While in standard *beta code* strings are all in capital letters and the actual capital letters are preceded by an asterisk, the library's implementation removes the need to type asterisks and allows to simply type uppercase/lowercase letters. **Note that the classical TLG writing system implementation is scheduled for v 0.12.0 as a new conversion option.**
+[^1]: While in standard *beta code* strings are all in capital letters and the actual capital letters are preceded by an asterisk, the library's implementation removes the need to type asterisks and allows to simply type uppercase/lowercase letters. **Note that the classical TLG writing system implementation is scheduled for v0.12.0 as a new conversion option.**
