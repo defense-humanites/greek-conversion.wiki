@@ -34,7 +34,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Chi              | `Χ` `χ`     | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`                  |
 | Psi              | `Ψ` `ψ`     | `Y` `y`   | `Ps` `ps`       |                                           |
 | Omega            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`           |
-| Interrogation    | `;`         | `?`       | `?`             |                                           |
+| Interrogation    | `U+037E ;`  | `?`       | `?`             |                                           |
 | Ano teleia       | `U+0387 ·`  | `;`       | `;`             |                                           |
 | Smooth breathing | `U+0313 ◌̓ ` | `)`       |                 |                                           |
 | Rough breathing  | `U+0314 ◌̔ ` | `(`       | `H h`           |                                           |
