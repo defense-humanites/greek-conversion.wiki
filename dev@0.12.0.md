@@ -49,7 +49,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
   removeDiacritics: true,
   useAdditionalChars: [
     AdditionalChars.DIGAMMA,
-    AdditionalChars.KOPPA,
+    AdditionalChars.ARCHAIC_KOPPA,
     AdditionalChars.LUNATE_SIGMA
   ],
   setTransliterationStyle: {
@@ -80,9 +80,37 @@ toTransliteration(
 
 #### SBL
 
-| Description                    | Reference                                                  |
-| ------------------------------ | ---------------------------------------------------------- |
-| Society of Biblical Literature | https://archive.org/details/sblhandbookofsty0000unse_g7i4/ |
+<table>
+<tr>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>Society of Biblical Literature</td>
+<td>
+
+https://archive.org/details/sblhandbookofsty0000unse_g7i4/
+
+</td>
+</tr>
+<tr>
+<td colspan=2>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  setTransliterationStyle: {
+    upsilon_y: true
+  }
+}
+```
+
+</td>
+</tr>
+</table>
 
 ## Conversion chart
 
