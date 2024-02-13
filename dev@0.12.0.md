@@ -67,9 +67,8 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 
 ```ts
 toTransliteration(
-  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an
-  KeyType.GREEK,                             // heurēm’ hēuron
-  Preset.ALA_LC                              // eutychesteron?
+  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an heurēm’
+  KeyType.GREEK, Preset.ALA_LC               // hēuron eutychesteron?
 );
 ```
 
