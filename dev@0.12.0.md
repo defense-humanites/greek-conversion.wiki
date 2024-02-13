@@ -25,12 +25,55 @@ The library provides a number of presets that follow some of the main conversion
 
 #### ALA-LC
 
-| Description                                        | Reference                                              |
-| -------------------------------------------------- | ------------------------------------------------------ |
-| American Library Association – Library of Congress | https://www.loc.gov/catdir/cpso/romanization/greek.pdf |
+<table>
+<tr>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>American Library Association – Library of Congress</td>
+<td>
 
-> [!NOTE]
-The transliteration produced by this preset is not reversible considering that (1) it removes diacritics; (2) it transliterates lunate sigmas as the ordinary form.
+https://www.loc.gov/catdir/cpso/romanization/greek.pdf
+
+</td>
+</tr>
+<tr>
+<td colspan=2>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  useAdditionalChars: [
+    AdditionalChars.DIGAMMA,
+    AdditionalChars.KOPPA,
+    AdditionalChars.LUNATE_SIGMA
+  ],
+  setTransliterationStyle: {
+    upsilon_y: true,
+    lunatesigma_s: true
+  }
+}
+```
+
+</td>
+</tr>
+</table>
+
+##### Example
+
+```ts
+toTransliteration(
+  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',
+  KeyType.GREEK,
+  Preset.ALA_LC
+);
+
+// ti toud’ an heurēm’ hēuron eutychesteron?
+```
 
 #### BNF
 
@@ -43,9 +86,6 @@ The transliteration produced by this preset is not reversible considering that (
 | Description                    | Reference                                                  |
 | ------------------------------ | ---------------------------------------------------------- |
 | Society of Biblical Literature | https://archive.org/details/sblhandbookofsty0000unse_g7i4/ |
-
-> [!NOTE]
-The transliteration produced by this preset is not reversible considering that it removes diacritics.
 
 ## Conversion chart
 
