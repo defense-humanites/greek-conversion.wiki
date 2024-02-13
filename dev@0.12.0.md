@@ -67,12 +67,10 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 
 ```ts
 toTransliteration(
-  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',
-  KeyType.GREEK,
-  Preset.ALA_LC
+  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an
+  KeyType.GREEK,                             // heurēm’ hēuron
+  Preset.ALA_LC                              // eutychesteron?
 );
-
-// ti toud’ an heurēm’ hēuron eutychesteron?
 ```
 
 #### BNF
