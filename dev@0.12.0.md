@@ -63,6 +63,12 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 </tr>
 </table>
 
+> [!WARNING]
+> The current implementation doesn't:
+> - add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
+> - remove iota adscript occurrences;
+> - transliterate greek numerals.
+
 ##### Example
 
 ```ts
@@ -74,9 +80,41 @@ toTransliteration(
 
 #### BNF
 
-| Description                      | Reference                                                           |
-| -------------------------------- | ------------------------------------------------------------------- |
-| Bibliothèque nationale de France | https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec |
+<table>
+<tr>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>Bibliothèque nationale de France</td>
+<td>
+
+https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
+
+</td>
+</tr>
+<tr>
+<td colspan=2>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  useAdditionalChars: [
+    AdditionalChars.DIGAMMA,
+    AdditionalChars.YOT,
+    AdditionalChars.LUNATE_SIGMA,
+    AdditionalChars.STIGMA,
+    AdditionalChars.KOPPA,
+    AdditionalChars.SAMPI
+  ]
+}
+```
+
+</td>
+</tr>
+</table>
 
 #### SBL
 
