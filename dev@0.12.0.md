@@ -1,10 +1,12 @@
 # Summary
 
-The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** (or *romanized*). Its general philosophy is to follow the institutional guidelines, but as there can be many some conversion options are available to alter the default behavior. While the default *transliterated* representation is mostly inspired by the (fr) [Bibliothèque nationale de France](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)'s guidelines, the *beta code* representation implements a subset of the classical [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf) with a modernized writing system.
+The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** — or *romanized*.
 
-# Presets
+The library tries to be as simple and flexible as possible. It provides both conversion presets that follow some of the main institutional guidelines and an access to the underlying conversion parameters to provide a granular control over the conversion process.
 
-The library provides a number of presets that follow some of the main conversion standards.
+# Conversion presets
+
+The library provides a number of presets that follow some of the main conversion standards. Find below the details for each defined preset, its potential limitations and conversion examples.
 
 ## Beta code
 
@@ -65,9 +67,10 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 
 > [!WARNING]
 > The current implementation doesn't:
-> - add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
-> - remove iota adscript occurrences;
-> - transliterate greek numerals.
+> - support rules that are not governed by a predicable law:
+>   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
+>   2. remove iota adscript occurrences;
+> - transliterate greek numerals (planned for **v0.13.0** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
 #### Example
 
