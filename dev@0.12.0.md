@@ -55,6 +55,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
     AdditionalChars.LUNATE_SIGMA
   ],
   setTransliterationStyle: {
+    rho_rh: true,
     upsilon_y: true,
     lunatesigma_s: true
   }
@@ -144,6 +145,7 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 {
   removeDiacritics: true,
   setTransliterationStyle: {
+    rho_rh: true,
     upsilon_y: true
   }
 }
