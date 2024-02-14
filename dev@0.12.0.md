@@ -1,29 +1,29 @@
-## Summary
+# Summary
 
 The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** (or *romanized*). Its general philosophy is to follow the institutional guidelines, but as there can be many some conversion options are available to alter the default behavior. While the default *transliterated* representation is mostly inspired by the (fr) [Bibliothèque nationale de France](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)'s guidelines, the *beta code* representation implements a subset of the classical [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf) with a modernized writing system.
 
-## Presets
+# Presets
 
 The library provides a number of presets that follow some of the main conversion standards.
 
-### Beta code
+## Beta code
 
-#### Modern
+### Modern
 
 | Description                               | Reference |
 | ----------------------------------------- | --------- |
 | `greek-conversion`'s own modernized style |           |
 
-#### TLG
+### TLG
 
 | Description               | Reference                                            |
 | ------------------------- | ---------------------------------------------------- |
 | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
 
 
-### Transliteration
+## Transliteration
 
-#### ALA-LC
+### ALA-LC
 
 <table>
 <tr>
@@ -69,7 +69,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 > - remove iota adscript occurrences;
 > - transliterate greek numerals.
 
-##### Example
+#### Example
 
 ```ts
 toTransliteration(
@@ -78,7 +78,7 @@ toTransliteration(
 );
 ```
 
-#### BNF
+### BNF
 
 <table>
 <tr>
@@ -116,7 +116,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 </tr>
 </table>
 
-#### SBL
+### SBL
 
 <table>
 <tr>
@@ -150,11 +150,11 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 </tr>
 </table>
 
-## Conversion chart
+# Conversion chart
 
 Find below the conversion chart for each available representation of a polytonic greek string:
 
-### Default characters
+## Default characters
 
 | Label            | Greek       | Beta code | Transliteration | Modified translit. (enabled option)       |
 | :--------------- | :---------- | :-------- | :-------------- | :---------------------------------------- |
@@ -194,7 +194,7 @@ Find below the conversion chart for each available representation of a polytonic
 
 [^1]: Diphthongs are transliterated `U` `u`.
 
-### Additional characters
+## Additional characters
 
 > Enable additional characters by setting the **`useAdditionalChars?: additionalChars | additionalChars[]`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with value `additionalChars.ALL`.
 
@@ -208,9 +208,9 @@ Find below the conversion chart for each available representation of a polytonic
 | Archaic koppa (`ARCHAIC_KOPPA`) | `Ϙ` `ϙ`     | `*#3` `#3` | `Ḳ` `ḳ`         |                                           |
 | Sampi (`SAMPI`)                 | `Ϡ` `ϡ`     | `*#5` `#5` | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
 
-#### Examples
+### Examples
 
-```js
+```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
   useAdditionalChars: additionalChars.ALL
 }) // ἍΓΙΟϹ
