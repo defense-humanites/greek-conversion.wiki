@@ -10,22 +10,69 @@ The library provides a number of presets that follow some of the main conversion
 
 ## Beta code
 
+> [!NOTE]
+> Only a subset of the large *Thesaurus Linguae Graecae* character set is implemented. 
+
 ### Modern
 
-| Description                               | Reference |
-| ----------------------------------------- | --------- |
-| `greek-conversion`'s own modernized style |           |
+<table>
+<tr>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+`greek-conversion`'s own modernized beta code defines a beta code flavor that aim to be easier to write than the canonical one.
+
+</td>
+<td>
+
+It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions: **(1)** only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary); **(2)** diacritical marks are always placed after the letter that carries them.
+
+</td>
+</tr>
+<tr>
+<td colspan=2>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{ useAdditionalChars: AdditionalChars.ALL }
+
+// Example
+
+toGreek(
+  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +        // Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ
+  'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',  // κινήσεως γάρ, αὕτη δὲ ἑτέρας,                   
+  KeyType.BETA_CODE, Preset.MODERN                                // εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
+);
+```
+
+</td>
+</tr>
+</table>
 
 ### TLG
+
+> [!WARNING]
+> This is NOT IMPLEMENTED YET (planned for **v0.13.0**).
 
 | Description               | Reference                                            |
 | ------------------------- | ---------------------------------------------------- |
 | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
 
-
 ## Transliteration
 
 ### ALA-LC
+
+> [!NOTE]
+> The current implementation doesn't:
+> - support rules that are not governed by a predictable law:
+>   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
+>   2. remove iota adscript occurrences;
+> - transliterate greek numerals (planned for **v0.13.0** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
 <table>
 <tr>
@@ -60,27 +107,18 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
     lunatesigma_s: true
   }
 }
-```
 
-</td>
-</tr>
-</table>
+// Example
 
-> [!WARNING]
-> The current implementation doesn't:
-> - support rules that are not governed by a predicable law:
->   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
->   2. remove iota adscript occurrences;
-> - transliterate greek numerals (planned for **v0.13.0** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
-
-#### Example
-
-```ts
 toTransliteration(
   'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an heurēm’
   KeyType.GREEK, Preset.ALA_LC               // hēuron eutychesteron?
 );
 ```
+
+</td>
+</tr>
+</table>
 
 ### BNF
 
