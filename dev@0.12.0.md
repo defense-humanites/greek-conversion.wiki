@@ -29,7 +29,9 @@ The library provides a number of presets that follow some of the main conversion
 </td>
 <td>
 
-It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions: **(1)** only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary); **(2)** diacritical marks are always placed after the letter that carries them.
+It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions:
+1. only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary);
+2. diacritical marks are always placed after the letter that carries them.
 
 </td>
 </tr>
@@ -44,10 +46,14 @@ It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae
 // Example
 
 toGreek(
-  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +        // Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ
-  'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',  // κινήσεως γάρ, αὕτη δὲ ἑτέρας,                   
-  KeyType.BETA_CODE, Preset.MODERN                                // εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
+  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +
+  'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
+  KeyType.BETA_CODE,
+  Preset.MODERN
 );
+
+// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
+// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
 ```
 
 </td>
