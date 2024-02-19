@@ -246,7 +246,7 @@ Find below the conversion chart for each available representation of a polytonic
 ## Additional characters
 
 > [!NOTE]
-> Enable additional characters by setting the **`useAdditionalChars?: additionalChars | additionalChars[]`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with value `additionalChars.ALL`.
+> Enable additional characters by setting the **`useAdditionalChars?: additionalChars[] | additionalChars`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with value `additionalChars.ALL`.
 
 | Label (`additionalChars`)       | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
 | :----------------------------   | :---------- | :--------  | :-------------- | :---------------------------------------- |
