@@ -74,9 +74,54 @@ This beta code flavor follows essentially the guidelines defined by the [*Thesau
 > [!WARNING]
 > This is NOT IMPLEMENTED YET (planned for **v0.13.0**).
 
-| Use              | Description               | Reference                                            |
-| ---------------- | ------------------------- | ---------------------------------------------------- |
-| **`Preset.TLG`** | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.TLG`**
+
+</td>
+<td>Thesaurus Linguae Graecae</td>
+<td>
+
+https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  useAdditionalChars: AdditionalChars.ALL,
+  setBetaCodeStyle: {
+    useTLGStyle: true
+  }
+}
+
+// Example
+
+toGreek(
+  '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,' +
+  'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
+  KeyType.BETA_CODE, Preset.MODERN_BC
+);
+
+// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
+// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
+```
+
+</td>
+</tr>
+</table>
 
 ## Transliteration
 
