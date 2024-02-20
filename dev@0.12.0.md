@@ -112,7 +112,7 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
 toGreek(
   '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,' +
   'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
-  KeyType.BETA_CODE, Preset.MODERN_BC
+  KeyType.BETA_CODE, Preset.TLG
 );
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
