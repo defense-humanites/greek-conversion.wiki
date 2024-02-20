@@ -17,7 +17,7 @@ The library provides a number of presets that follow some of the main conversion
 
 <table>
 <tr>
-<th>Name</th>
+<th>Use</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
@@ -25,7 +25,7 @@ The library provides a number of presets that follow some of the main conversion
 <tr>
 <td>
 
-**`MODERN_BC`**
+**`Preset.MODERN_BC`**
 
 </td>
 <td>
@@ -70,9 +70,9 @@ toGreek(
 > [!WARNING]
 > This is NOT IMPLEMENTED YET (planned for **v0.13.0**).
 
-| Name      | Description               | Reference                                            |
-| --------- | ------------------------- | ---------------------------------------------------- |
-| **`TLG`** | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
+| Use              | Description               | Reference                                            |
+| ---------------- | ------------------------- | ---------------------------------------------------- |
+| **`Preset.TLG`** | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
 
 ## Transliteration
 
@@ -87,7 +87,7 @@ toGreek(
 
 <table>
 <tr>
-<th>Name</th>
+<th>Use</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
@@ -95,7 +95,7 @@ toGreek(
 <tr>
 <td>
 
-**`ALA_LC`**
+**`Preset.ALA_LC`**
 
 </td>
 <td>American Library Association – Library of Congress</td>
@@ -141,7 +141,7 @@ toTransliteration(
 
 <table>
 <tr>
-<th>Name</th>
+<th>Use</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
@@ -149,7 +149,7 @@ toTransliteration(
 <tr>
 <td>
 
-**`BNF`**
+**`Preset.BNF`**
 
 </td>
 <td>Bibliothèque nationale de France</td>
@@ -185,7 +185,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 
 <table>
 <tr>
-<th>Name</th>
+<th>Use</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
@@ -193,7 +193,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 <tr>
 <td>
 
-**`SBL`**
+**`Preset.SBL`**
 
 </td>
 <td>Society of Biblical Literature</td>
