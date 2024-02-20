@@ -70,9 +70,9 @@ toGreek(
 > [!WARNING]
 > This is NOT IMPLEMENTED YET (planned for **v0.13.0**).
 
-| Description               | Reference                                            |
-| ------------------------- | ---------------------------------------------------- |
-| Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
+| Name      | Description               | Reference                                            |
+| --------- | ------------------------- | ---------------------------------------------------- |
+| **`TLG`** | Thesaurus Linguae Graecae | https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf |
 
 ## Transliteration
 
