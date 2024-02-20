@@ -35,9 +35,7 @@ The library provides a number of presets that follow some of the main conversion
 </td>
 <td>
 
-It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions:
-1. only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary);
-2. diacritical marks are always placed after the letter that carries them.
+*See below*
 
 </td>
 </tr>
@@ -64,6 +62,12 @@ toGreek(
 </td>
 </tr>
 </table>
+
+#### Reference
+
+This beta code flavor follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions:
+1. only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary);
+2. diacritical marks are always placed after the letter that carries them.
 
 ### TLG
 
