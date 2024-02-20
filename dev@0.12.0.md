@@ -11,7 +11,7 @@ The library provides a number of presets that follow some of the main conversion
 ## Beta code
 
 > [!NOTE]
-> Only a subset of the large *Thesaurus Linguae Graecae* character set is implemented (see the [conversion chart](conversion-chart)). 
+> Only a subset of the large *Thesaurus Linguae Graecae* character set is implemented (see the [conversion chart](#conversion-chart)). 
 
 ### Modern beta code
 
