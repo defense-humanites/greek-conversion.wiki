@@ -17,11 +17,17 @@ The library provides a number of presets that follow some of the main conversion
 
 <table>
 <tr>
+<th>Name</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
 <tr>
 <tr>
+<td>
+
+**`MODERN_BC`**
+
+</td>
 <td>
 
 `greek-conversion`'s own modernized beta code defines a beta code flavor that aim to be easier to write than the canonical one.
@@ -36,7 +42,7 @@ It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae
 </td>
 </tr>
 <tr>
-<td colspan=2>
+<td colspan=3>
 
 ```ts
 // Corresponding `IConversionOptions`
@@ -48,8 +54,7 @@ It follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae
 toGreek(
   'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +
   'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
-  KeyType.BETA_CODE,
-  Preset.MODERN
+  KeyType.BETA_CODE, Preset.MODERN_BC
 );
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
@@ -82,11 +87,17 @@ toGreek(
 
 <table>
 <tr>
+<th>Name</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
 <tr>
 <tr>
+<td>
+
+**`ALA_LC`**
+
+</td>
 <td>American Library Association – Library of Congress</td>
 <td>
 
@@ -95,7 +106,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 </td>
 </tr>
 <tr>
-<td colspan=2>
+<td colspan=3>
 
 ```ts
 // Corresponding `IConversionOptions`
@@ -130,11 +141,17 @@ toTransliteration(
 
 <table>
 <tr>
+<th>Name</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
 <tr>
 <tr>
+<td>
+
+**`BNF`**
+
+</td>
 <td>Bibliothèque nationale de France</td>
 <td>
 
@@ -143,7 +160,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 </td>
 </tr>
 <tr>
-<td colspan=2>
+<td colspan=3>
 
 ```ts
 // Corresponding `IConversionOptions`
@@ -168,11 +185,17 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 
 <table>
 <tr>
+<th>Name</th>
 <th>Description</th>
 <th>Reference</th>
 </tr>
 <tr>
 <tr>
+<td>
+
+**`SBL`**
+
+</td>
 <td>Society of Biblical Literature</td>
 <td>
 
@@ -181,7 +204,7 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 </td>
 </tr>
 <tr>
-<td colspan=2>
+<td colspan=3>
 
 ```ts
 // Corresponding `IConversionOptions`
