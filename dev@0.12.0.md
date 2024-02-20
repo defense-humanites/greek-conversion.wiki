@@ -13,7 +13,7 @@ The library provides a number of presets that follow some of the main conversion
 > [!NOTE]
 > Only a subset of the large *Thesaurus Linguae Graecae* character set is implemented. 
 
-### Modern
+### Modern beta code
 
 <table>
 <tr>
