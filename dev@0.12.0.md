@@ -72,7 +72,7 @@ This beta code flavor follows essentially the guidelines defined by the [*Thesau
 ### TLG
 
 > [!WARNING]
-> This is NOT IMPLEMENTED YET (planned for **v0.13.0**).
+> This is NOT IMPLEMENTED YET (planned for **v0.13**).
 
 <table>
 <tr>
@@ -132,7 +132,7 @@ toGreek(
 > - support rules that are not governed by a predictable law:
 >   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
 >   2. remove iota adscript occurrences;
-> - transliterate greek numerals (planned for **v0.13.0** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
+> - transliterate greek numerals (planned for **v0.13** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
 <table>
 <tr>
