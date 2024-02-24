@@ -4,11 +4,12 @@ The documents listed below have been consulted but it doesn't necessarily mean t
 * [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf)
 ### Transliteration
 * [ISO 843:1997](https://cdn.standards.iteh.ai/samples/5215/ebfdc4425f834833a5fe07c44f2dca79/ISO-843-1997.pdf)
+* (fr) [Translittération du grec - BNF](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
 * [ALA-LC Romanization Tables](https://www.loc.gov/catdir/cpso/romanization/greek.pdf)
 * [The SBL handbook of style (second edition)](https://archive.org/details/sblhandbookofsty0000unse_g7i4/)
+* [Polytonic Transliteration of Ancient Greek (P-TAG)](https://www.ucm.es/data/cont/media/www/pag-45848/UMannheim%20Transliteration%20Chart.pdf)
 * [Romanization of Greek - Wikipedia](https://en.wikipedia.org/wiki/Romanization_of_Greek)
 * [Ancient Greek transliteration - Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Ancient_Greek_transliteration)
-* (fr) [Translittération du grec - BNF](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
 
 ## Unicode and font considerations
 * [Polytonic Greek: a guide for type designers](https://github.com/irenevlachou/Polytonic-tutorial)
