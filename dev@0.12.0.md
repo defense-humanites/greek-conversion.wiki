@@ -334,14 +334,14 @@ Find below the conversion chart for each available representation of a polytonic
 
 ```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
-  useAdditionalChars: additionalChars.ALL
+  useAdditionalChars: additionalChars.LUNATE_SIGMA
 }) // ἍΓΙΟϹ
 
+toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
+  useAdditionalChars: [additionalChars.DIGAMMA, additionalChars.YOT]
+}) // basilhvos, diϳos
+
 toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
-  useAdditionalChars: [
-    additionalChars.STIGMA,
-    additionalChars.KOPPA,
-    additionalChars.SAMPI
-  ]
+  useAdditionalChars: additionalChars.ALL
 }) // c̄, q, s̄
 ```
