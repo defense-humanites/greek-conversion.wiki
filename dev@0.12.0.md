@@ -11,7 +11,7 @@ The library provides a number of presets that follow some of the main conversion
 ## Beta code
 
 > [!NOTE]
-> Only a subset of the large *Thesaurus Linguae Graecae* character set (1000+), including the `Greek Alphabet` and parts of the `Additional Characters` section, is implemented (see the [conversion chart](#conversion-chart)).
+> Only a subset of the large *Thesaurus Linguae Graecae* character set (1000+), including the `Greek Alphabet` and parts of `Additional Punctuation and Characters` & `Additional Characters` sections, is implemented (see the [conversion chart](#conversion-chart)).
 
 ### Modern beta code
 
@@ -312,6 +312,8 @@ Find below the conversion chart for each available representation of a polytonic
 | Tilde            | `U+0342 ◌͂`  | `=`       | `U+0303 ◌̃ `     |                                           |
 | Diaeresis        | `U+0308 ◌̈ ` | `+`       | `U+0308 ◌̈ `     |                                           |
 | Iota subscript   | `U+0345 ◌ͅ`  | `\|`      | `U+0327 ◌̧`      |                                           |
+| Macron           | `U+0304 ◌̄ ` | `%26`     | `U+0304 ◌̄`      |                                           |
+| Breve            | `U+0306 ◌̆ ` | `%27`     | `U+0306 ◌̆`      |                                           |
 
 [^1]: Diphthongs are transliterated `U` `u`.
 
