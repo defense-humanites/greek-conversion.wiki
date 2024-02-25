@@ -311,7 +311,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Omega                            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`     |
 | Question mark                    | `U+037E ;`  | `;`       | `?`             |                                     |
 | Ano teleia                       | `U+0387 ·`  | `:`       | `;`             |                                     |
-| Smooth breathing                 | `U+0313 ◌̓ ` | `)`       | ``[^2]          |                                     |
+| Smooth breathing                 | `U+0313 ◌̓ ` | `)`       | ` `[^2]         |                                     |
 | Rough breathing                  | `U+0314 ◌̔ ` | `(`       | `H h`           |                                     |
 | Acute accent ('oxia' or 'tonos') | `U+0301 ◌́ ` | `/`       | `U+0301 ◌́ `     |                                     |
 | Perispomenon                     | `U+0342 ◌͂`  | `=`       | `U+0303 ◌̃ `     |                                     |
