@@ -30,7 +30,7 @@ The library provides a number of presets that follow some of the main conversion
 </td>
 <td>
 
-`greek-conversion`'s own modernized beta code defines a beta code flavor that aim to be easier to write than the canonical one.
+`greek-conversion`'s own modernized beta code defines a beta code flavor that aims to be easier to write than the canonical one.
 
 </td>
 <td>
