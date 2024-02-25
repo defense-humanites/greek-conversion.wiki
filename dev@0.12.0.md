@@ -322,7 +322,10 @@ Find below the conversion chart for each available representation of a polytonic
 | Macron                           | `U+0304 ◌̄ ` | `%26`     | `U+0304 ◌̄`      |                                     |
 | Breve                            | `U+0306 ◌̆ ` | `%27`     | `U+0306 ◌̆`      |                                     |
 
+---
+
 [^1]: Diphthongs are transliterated `U` `u`.
+
 [^2]: Coronides are transliterated `U+0313 ◌̓ `.
 
 ## Additional characters
