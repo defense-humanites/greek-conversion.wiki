@@ -192,7 +192,7 @@ toTransliteration(
 > This preset is an adaptation of the `ISO 843 (1997)` norm that handles special cases not covered by this norm. It also defines alternatives to the ISO transliteration when divergent forms can coexist. This implementation uses the alternative forms for ancient Greek (see reference, rule 2. n. 2). While the reference defines an 'ISO form' and a 'reference form', this implementation returns a unique form.
 
 > [!NOTE]
-> The current implementation doesn't support rules numbered 4.1.1, 4.1.2 & 7.
+> The current implementation doesn't support rules numbered 4.1.1., 4.1.2., 4.3. n. 4 & 7.
 
 <table>
 <tr>
