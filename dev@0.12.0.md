@@ -45,7 +45,7 @@ The library provides a number of presets that follow some of the main conversion
 ```ts
 // Corresponding `IConversionOptions`
 
-{ useAdditionalChars: AdditionalChars.ALL }
+{ useAdditionalChars: AdditionalChar.ALL }
 
 // Example
 
@@ -101,7 +101,7 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
 // Corresponding `IConversionOptions`
 
 {
-  useAdditionalChars: AdditionalChars.ALL,
+  useAdditionalChars: AdditionalChar.ALL,
   setBetaCodeStyle: {
     useTLGStyle: true
   }
@@ -163,9 +163,9 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 {
   removeDiacritics: true,
   useAdditionalChars: [
-    AdditionalChars.DIGAMMA,
-    AdditionalChars.ARCHAIC_KOPPA,
-    AdditionalChars.LUNATE_SIGMA
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.ARCHAIC_KOPPA,
+    AdditionalChar.LUNATE_SIGMA
   ],
   setTransliterationStyle: {
     rho_rh: true,
@@ -223,12 +223,12 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 {
   removeDiacritics: false,
   useAdditionalChars: [
-    AdditionalChars.DIGAMMA,
-    AdditionalChars.YOT,
-    AdditionalChars.LUNATE_SIGMA,
-    AdditionalChars.STIGMA,
-    AdditionalChars.KOPPA,
-    AdditionalChars.SAMPI
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.YOT,
+    AdditionalChar.LUNATE_SIGMA,
+    AdditionalChar.STIGMA,
+    AdditionalChar.KOPPA,
+    AdditionalChar.SAMPI
   ]
 }
 ```
@@ -332,9 +332,9 @@ Find below the conversion chart for each available representation of a polytonic
 ## Additional characters
 
 > [!NOTE]
-> Enable additional characters by setting the **`useAdditionalChars?: additionalChars[] | additionalChars`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with value `additionalChars.ALL`.
+> Enable additional characters by setting the **`useAdditionalChars?: AdditionalChar[] | AdditionalChar`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with `AdditionalChar.ALL`.
 
-| Label (`additionalChars`)       | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
+| Label (`AdditionalChar`)        | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
 | :----------------------------   | :---------- | :--------  | :-------------- | :---------------------------------------- |
 | Digamma (`DIGAMMA`)             | `Ϝ` `ϝ`     | `V` `v`    | `W` `w`         |                                           |
 | Yot (`YOT`)                     | `Ϳ` `ϳ`     | `J` `j`    | `J` `j`         |                                           |
@@ -348,14 +348,14 @@ Find below the conversion chart for each available representation of a polytonic
 
 ```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
-  useAdditionalChars: additionalChars.LUNATE_SIGMA
+  useAdditionalChars: AdditionalChar.LUNATE_SIGMA
 }) // ἍΓΙΟϹ
 
 toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
-  useAdditionalChars: [additionalChars.DIGAMMA, additionalChars.YOT]
+  useAdditionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
 }) // basilhvos, diϳos
 
 toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
-  useAdditionalChars: additionalChars.ALL
+  useAdditionalChars: AdditionalChar.ALL
 }) // c̄, q, s̄
 ```
