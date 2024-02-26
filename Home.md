@@ -53,7 +53,7 @@ toGreek(
   'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +
   'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
   KeyType.BETA_CODE, Preset.MODERN_BC
-);
+)
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
 // αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
@@ -113,7 +113,7 @@ toGreek(
   '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,' +
   'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
   KeyType.BETA_CODE, Preset.TLG
-);
+)
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
 // αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
@@ -179,7 +179,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 toTransliteration(
   'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an heurēm’
   KeyType.GREEK, Preset.ALA_LC               // hēuron eutychesteron?
-);
+)
 ```
 
 </td>
@@ -231,6 +231,10 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
     AdditionalChar.SAMPI
   ]
 }
+
+// Example
+
+toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // huïkòn páschein
 ```
 
 </td>
@@ -272,6 +276,13 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
     upsilon_y: true
   }
 }
+
+// Example
+
+toTransliteration(
+  'alaϲta de ϝerga pathon kaka mēϲamenoi',  // alaϲta de ϝerga pathon
+  KeyType.GREEK, Preset.SBL                 // kaka mēϲamenoi
+)
 ```
 
 </td>
