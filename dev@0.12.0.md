@@ -221,6 +221,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 // Corresponding `IConversionOptions`
 
 {
+  removeDiacritics: false,
   useAdditionalChars: [
     AdditionalChars.DIGAMMA,
     AdditionalChars.YOT,
