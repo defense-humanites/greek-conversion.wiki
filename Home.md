@@ -1,77 +1,361 @@
-## Summary
+# Summary
 
-The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** (or *romanized*). Its general philosophy is to follow the institutional guidelines, but as there can be many some conversion options are available to alter the default behavior. While the default *transliterated* representation is mostly inspired by the (fr) [Bibliothèque nationale de France](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)'s guidelines, the *beta code* representation implements a subset of the classical [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf) with a modernized writing system[^1].
+The purpose of this library is to deal with multiple representations of a polytonic greek string, namely **beta code**, **polytonic greek** & **transliterated** — or *romanized*.
 
-## Conversion chart
+The library tries to be as simple and flexible as possible. It provides both conversion presets that follow some of the main institutional guidelines and an access to the underlying conversion parameters to provide a granular control over the conversion process.
+
+# Conversion presets
+
+The library provides a number of presets that follow some of the main conversion standards. Find below the details for each defined preset, its potential limitations and conversion examples.
+
+## Beta code
+
+> [!NOTE]
+> Only a subset of the large *Thesaurus Linguae Graecae* character set (1000+), including the `Greek Alphabet` and parts of `Additional Punctuation and Characters` & `Additional Characters` sections, is implemented (see the [conversion chart](#conversion-chart)).
+
+### Modern beta code
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.MODERN_BC`**
+
+</td>
+<td>
+
+`greek-conversion`'s own modernized beta code defines a beta code flavor that aims to be easier to write than the canonical one.
+
+</td>
+<td>
+
+*See below*
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{ useAdditionalChars: AdditionalChar.ALL }
+
+// Example
+
+toGreek(
+  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +
+  'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
+  KeyType.BETA_CODE, Preset.MODERN_BC
+);
+
+// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
+// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
+```
+
+</td>
+</tr>
+</table>
+
+#### Reference
+
+This beta code flavor follows essentially the guidelines defined by the [*Thesaurus Linguae Graecae*](#TLG), with these restrictions:
+1. only capital letters are written in capitals (adding an asterisk before a capital letter becomes unnecessary);
+2. diacritical marks are always placed after the letter that carries them.
+
+### TLG
+
+> [!WARNING]
+> This is NOT IMPLEMENTED YET (planned for **v0.13**).
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.TLG`**
+
+</td>
+<td>Thesaurus Linguae Graecae</td>
+<td>
+
+https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  useAdditionalChars: AdditionalChar.ALL,
+  setBetaCodeStyle: {
+    useTLGStyle: true
+  }
+}
+
+// Example
+
+toGreek(
+  '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,' +
+  'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
+  KeyType.BETA_CODE, Preset.TLG
+);
+
+// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
+// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
+```
+
+</td>
+</tr>
+</table>
+
+## Transliteration
+
+### ALA-LC
+
+> [!NOTE]
+> The current implementation doesn't:
+> - support rules that are not governed by a predictable law:
+>   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
+>   2. remove iota adscript occurrences (generally undifferentiated from the 'Greek Small Letter Iota');
+> - transliterate greek numerals (planned for **v0.13** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.ALA_LC`**
+
+</td>
+<td>American Library Association – Library of Congress</td>
+<td>
+
+https://www.loc.gov/catdir/cpso/romanization/greek.pdf
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  useAdditionalChars: [
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.ARCHAIC_KOPPA,
+    AdditionalChar.LUNATE_SIGMA
+  ],
+  setTransliterationStyle: {
+    rho_rh: true,
+    upsilon_y: true,
+    lunatesigma_s: true
+  }
+}
+
+// Example
+
+toTransliteration(
+  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an heurēm’
+  KeyType.GREEK, Preset.ALA_LC               // hēuron eutychesteron?
+);
+```
+
+</td>
+</tr>
+</table>
+
+### BNF
+
+> [!IMPORTANT]
+> This preset is an adaptation of the `ISO 843 (1997)` norm that handles special cases not covered by this norm. It also defines alternatives to the ISO transliteration when divergent forms can coexist. This implementation uses the alternative forms for ancient Greek (see reference, rule 2. n. 1). While the reference defines an 'ISO form' and a 'reference form', this implementation returns a unique form.
+
+> [!NOTE]
+> The current implementation doesn't support rules numbered 4.1.1., 4.1.2., 4.3. n. 4 & 7.
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.BNF`**
+
+</td>
+<td>Bibliothèque nationale de France</td>
+<td>
+
+https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: false,
+  useAdditionalChars: [
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.YOT,
+    AdditionalChar.LUNATE_SIGMA,
+    AdditionalChar.STIGMA,
+    AdditionalChar.KOPPA,
+    AdditionalChar.SAMPI
+  ]
+}
+```
+
+</td>
+</tr>
+</table>
+
+### SBL
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.SBL`**
+
+</td>
+<td>Society of Biblical Literature</td>
+<td>
+
+https://archive.org/details/sblhandbookofsty0000unse_g7i4/
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  setTransliterationStyle: {
+    rho_rh: true,
+    upsilon_y: true
+  }
+}
+```
+
+</td>
+</tr>
+</table>
+
+# Conversion chart
 
 Find below the conversion chart for each available representation of a polytonic greek string:
 
-### Default characters
+## Default characters
 
-| Label            | Greek       | Beta code | Transliteration | Modified translit. (enabled option)       |
-| :--------------- | :---------- | :-------- | :-------------- | :---------------------------------------- |
-| Alpha            | `Α` `a`     | `A` `a`   | `A` `a`         |                                           |
-| Beta             | `Β` `b`     | `B` `b`   | `B` `b`         |                                           |
-| Gamma            | `Γ` `γ`     | `G` `g`   | `G` `g`         |                                           |
-| Delta            | `Δ` `δ`     | `D` `d`   | `D` `d`         |                                           |
-| Epsilon          | `Ε` `ε`     | `E` `e`   | `E` `e`         |                                           |
-| Zeta             | `Ζ` `ζ`     | `Z` `z`   | `Z` `z`         |                                           |
-| Eta              | `Η` `η`     | `H` `h`   | `Ē` `ē`         | **`Ê` `ê`** `(useCxOverMacron)`           |
-| Theta            | `Θ` `θ`     | `Q` `q`   | `Th` `th`       |                                           |
-| Iota             | `Ι` `ι`     | `I` `i`   | `I` `i`         |                                           |
-| Kappa            | `Κ` `κ`     | `K` `k`   | `K` `k`         |                                           |
-| Lambda           | `Λ` `λ`     | `L` `l`   | `L` `l`         |                                           |
-| Mu               | `Μ` `μ`     | `M` `m`   | `M` `m`         |                                           |
-| Nu               | `Ν` `ν`     | `N` `n`   | `N` `n`         |                                           |
-| Xi               | `Ξ` `ξ`     | `C` `c`   | `X` `x`         | **`Ks` `ks`** `(xi_ks)`                   |
-| Omicron          | `Ο` `ο`     | `O` `o`   | `O` `o`         |                                           |
-| Pi               | `Π` `π`     | `P` `p`   | `P` `p`         |                                           |
-| Rho              | `Ρ` `ρ`     | `R` `r`   | `R(h)` `r(h)`   |                                           |
-| Sigma            | `Σ` `σ/ϛ`   | `S` `s`   | `S` `s`         |                                           |
-| Tau              | `Τ` `τ`     | `T` `t`   | `T` `t`         |                                           |
-| Upsilon          | `Υ` `υ`     | `U` `u`   | `U` `u`         |                                           |
-| Phi              | `Φ` `φ`     | `F` `f`   | `Ph` `ph`       |                                           |
-| Chi              | `Χ` `χ`     | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`                  |
-| Psi              | `Ψ` `ψ`     | `Y` `y`   | `Ps` `ps`       |                                           |
-| Omega            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`           |
-| Interrogation    | `U+037E ;`  | `?`       | `?`             |                                           |
-| Ano teleia       | `U+0387 ·`  | `;`       | `;`             |                                           |
-| Smooth breathing | `U+0313 ◌̓ ` | `)`       |                 |                                           |
-| Rough breathing  | `U+0314 ◌̔ ` | `(`       | `H h`           |                                           |
-| Accute accent    | `U+0301 ◌́ ` | `/`       | `U+0301 ◌́ `     |                                           |
-| Grave accent     | `U+0300 ◌̀ ` | `\`       | `U+0300 ◌̀ `     |                                           |
-| Tilde            | `U+0342 ◌͂`  | `=`       | `U+0303 ◌̃ `     |                                           |
-| Diaeresis        | `U+0308 ◌̈ ` | `+`       | `U+0308 ◌̈ `     |                                           |
-| Iota subscript   | `U+0345 ◌ͅ`  | `\|`      | `U+0327 ◌̧`      |                                           |
+| Label                            | Greek       | Beta code | Transliteration | Modified translit. (enabled option) |
+| :------------------------------- | :---------- | :-------- | :-------------- | :---------------------------------- |
+| Alpha                            | `Α` `a`     | `A` `a`   | `A` `a`         |                                     |
+| Beta                             | `Β` `b`     | `B` `b`   | `B` `b`         |                                     |
+| Gamma                            | `Γ` `γ`     | `G` `g`   | `G` `g`         |                                     |
+| Delta                            | `Δ` `δ`     | `D` `d`   | `D` `d`         |                                     |
+| Epsilon                          | `Ε` `ε`     | `E` `e`   | `E` `e`         |                                     |
+| Zeta                             | `Ζ` `ζ`     | `Z` `z`   | `Z` `z`         |                                     |
+| Eta                              | `Η` `η`     | `H` `h`   | `Ē` `ē`         | **`Ê` `ê`** `(useCxOverMacron)`     |
+| Theta                            | `Θ` `θ`     | `Q` `q`   | `Th` `th`       |                                     |
+| Iota                             | `Ι` `ι`     | `I` `i`   | `I` `i`         |                                     |
+| Kappa                            | `Κ` `κ`     | `K` `k`   | `K` `k`         |                                     |
+| Lambda                           | `Λ` `λ`     | `L` `l`   | `L` `l`         |                                     |
+| Mu                               | `Μ` `μ`     | `M` `m`   | `M` `m`         |                                     |
+| Nu                               | `Ν` `ν`     | `N` `n`   | `N` `n`         |                                     |
+| Xi                               | `Ξ` `ξ`     | `C` `c`   | `X` `x`         | **`Ks` `ks`** `(xi_ks)`             |
+| Omicron                          | `Ο` `ο`     | `O` `o`   | `O` `o`         |                                     |
+| Pi                               | `Π` `π`     | `P` `p`   | `P` `p`         |                                     |
+| Rho                              | `Ρ` `ρ`     | `R` `r`   | `R(h)` `r(h)`   |                                     |
+| Sigma                            | `Σ` `σ/ϛ`   | `S` `s`   | `S` `s`         |                                     |
+| Tau                              | `Τ` `τ`     | `T` `t`   | `T` `t`         |                                     |
+| Upsilon                          | `Υ` `υ`     | `U` `u`   | `U` `u`         | **`Y` `y`** `(upsilon_y)`[^1]       |
+| Phi                              | `Φ` `φ`     | `F` `f`   | `Ph` `ph`       |                                     |
+| Chi                              | `Χ` `χ`     | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`            |
+| Psi                              | `Ψ` `ψ`     | `Y` `y`   | `Ps` `ps`       |                                     |
+| Omega                            | `Ω` `ω`     | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`     |
+| Question mark                    | `U+037E ;`  | `;`       | `?`             |                                     |
+| Ano teleia                       | `U+0387 ·`  | `:`       | `;`             |                                     |
+| Smooth breathing                 | `U+0313 ◌̓ ` | `)`       | ` `[^2]         |                                     |
+| Rough breathing                  | `U+0314 ◌̔ ` | `(`       | `H h`           |                                     |
+| Acute accent ('oxia' or 'tonos') | `U+0301 ◌́ ` | `/`       | `U+0301 ◌́ `     |                                     |
+| Perispomenon                     | `U+0342 ◌͂`  | `=`       | `U+0303 ◌̃ `     |                                     |
+| Grave accent ('varia')           | `U+0300 ◌̀ ` | `\`       | `U+0300 ◌̀ `     |                                     |
+| Diaeresis                        | `U+0308 ◌̈ ` | `+`       | `U+0308 ◌̈ `     |                                     |
+| Iota subscript                   | `U+0345 ◌ͅ`  | `\|`      | `U+0327 ◌̧`      |                                     |
+| Dot below                        | `U+0323 ◌̣`  | `?`       | `U+0323 ◌̣`      |                                     |
+| Macron                           | `U+0304 ◌̄ ` | `%26`     | `U+0304 ◌̄`      |                                     |
+| Breve                            | `U+0306 ◌̆ ` | `%27`     | `U+0306 ◌̆`      |                                     |
 
-### Additional letters
-
-> Enable additional letters by setting the **`useAdditionalLetters?: additionalLetters | additionalLetters[]`** property from **IConversionOptions**. Note that you can enable all the additional letters at once with value `additionalLetters.ALL`.
-
-| Label (`additionalLetters`)   | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
-| :---------------------------- | :---------- | :--------  | :-------------- | :---------------------------------------- |
-| Digamma (`DIGAMMA`)           | `Ϝ` `ϝ`     | `V` `v`    | `W` `w`         |                                           |
-| Yot (`YOT`)                   | `Ϳ` `ϳ`     | `J` `j`    | `J` `j`         |                                           |
-| Lunate sigma (`LUNATE_SIGMA`) | `Ϲ` `ϲ`     | `S3` `s3`  | `C` `c`         |                                           |
-| Stigma (`STIGMA`)             | `Ϛ` `ϛ`     | `*#2` `#2` | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCxOverMacron)`           |
-| Koppa (`KOPPA`)               | `Ϟ` `ϟ`     | `*#1` `#1` | `Q` `q`         |                                           |
-| Sampi (`SAMPI`)               | `Ϡ` `ϡ`     | `*#5` `#5` | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
-
-#### Examples
-
-```js
-toGreek('A(/GIOS3', keyType.BETA_CODE, {
-  useAdditionalLetters: additionalLetters.ALL
-}) // ἍΓΙΟϹ
-
-toTransliteration('ϛ, ϟ, ϡ', keyType.GREEK, {
-  useAdditionalLetters: [
-    additionalLetters.STIGMA,
-    additionalLetters.KOPPA,
-    additionalLetters.SAMPI
-  ]
-}) // c̄, q, s̄
-```
 ---
 
-[^1]: While in standard *beta code* strings are all in capital letters and the actual capital letters are preceded by an asterisk, the library's implementation removes the need to type asterisks and allows to simply type uppercase/lowercase letters. **Note that the classical TLG writing system implementation is scheduled for v0.12.0 as a new conversion option.**
+[^1]: Diphthongs are transliterated `U` `u`.
+
+[^2]: Coronides are transliterated `U+0313 ◌̓ `.
+
+## Additional characters
+
+> [!NOTE]
+> Enable additional characters by setting the **`useAdditionalChars?: AdditionalChar[] | AdditionalChar`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with `AdditionalChar.ALL`.
+
+| Label (`AdditionalChar`)        | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
+| :----------------------------   | :---------- | :--------  | :-------------- | :---------------------------------------- |
+| Digamma (`DIGAMMA`)             | `Ϝ` `ϝ`     | `V` `v`    | `W` `w`         |                                           |
+| Yot (`YOT`)                     | `Ϳ` `ϳ`     | `J` `j`    | `J` `j`         |                                           |
+| Lunate sigma (`LUNATE_SIGMA`)   | `Ϲ` `ϲ`     | `S3` `s3`  | `C` `c`         | **`S` `s`** `(lunatesigma_s)`             |
+| Stigma (`STIGMA`)               | `Ϛ` `ϛ`     | `*#2` `#2` | `C̄` `c̄`         | **`Ĉ` `ĉ`** `(useCxOverMacron)`           |
+| Koppa (`KOPPA`)                 | `Ϟ` `ϟ`     | `*#1` `#1` | `Q` `q`         |                                           |
+| Archaic koppa (`ARCHAIC_KOPPA`) | `Ϙ` `ϙ`     | `*#3` `#3` | `Ḳ` `ḳ`         |                                           |
+| Sampi (`SAMPI`)                 | `Ϡ` `ϡ`     | `*#5` `#5` | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
+
+### Examples
+
+```ts
+toGreek('A(/GIOS3', KeyType.BETA_CODE, {
+  useAdditionalChars: AdditionalChar.LUNATE_SIGMA
+}) // ἍΓΙΟϹ
+
+toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
+  useAdditionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
+}) // basilhvos, diϳos
+
+toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
+  useAdditionalChars: AdditionalChar.ALL
+}) // c̄, q, s̄
+```
