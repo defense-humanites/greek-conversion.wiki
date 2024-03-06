@@ -72,7 +72,7 @@ This beta code flavor follows essentially the guidelines defined by the [*Thesau
 ### TLG
 
 > [!WARNING]
-> This is NOT IMPLEMENTED YET (planned for **v0.13**).
+> This is NOT IMPLEMENTED YET (planned for **v0.14**).
 
 <table>
 <tr>
@@ -101,10 +101,10 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
 // Corresponding `IConversionOptions`
 
 {
-  useAdditionalChars: AdditionalChar.ALL,
   setBetaCodeStyle: {
     useTLGStyle: true
-  }
+  },
+  useAdditionalChars: AdditionalChar.ALL
 }
 
 // Example
@@ -162,16 +162,16 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 
 {
   removeDiacritics: true,
-  useAdditionalChars: [
-    AdditionalChar.DIGAMMA,
-    AdditionalChar.ARCHAIC_KOPPA,
-    AdditionalChar.LUNATE_SIGMA
-  ],
   setTransliterationStyle: {
     rho_rh: true,
     upsilon_y: true,
     lunatesigma_s: true
-  }
+  },
+  useAdditionalChars: [
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.ARCHAIC_KOPPA,
+    AdditionalChar.LUNATE_SIGMA
+  ]
 }
 
 // Example
@@ -235,6 +235,54 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 // Example
 
 toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // huïkòn páschein
+```
+
+</td>
+</tr>
+</table>
+
+### ISO 843 (1997)
+
+> [!WARNING]
+> This is NOT IMPLEMENTED YET (planned for **v0.13**).
+
+<table>
+<tr>
+<th>Use</th>
+<th>Description</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.ISO`**
+
+</td>
+<td>ISO 843 (1997) &mdash; Type 1 (Transliteration)</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  setTransliterationStyle: {
+    beta_v: true,
+    eta_i: true,
+    phi_f: true,
+    upsilon_y: true,
+    lunatesigma_s: true
+  },
+  useAdditionalChars: [
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.YOT,
+    AdditionalChar.LUNATE_SIGMA
+  ]
+}
+
+// Example
 ```
 
 </td>
