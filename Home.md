@@ -267,7 +267,7 @@ toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // h
 // Corresponding `IConversionOptions`
 
 {
-  removeDiacritics: true,
+  removeDiacritics: false,
   setTransliterationStyle: {
     beta_v: true,
     eta_i: true,
