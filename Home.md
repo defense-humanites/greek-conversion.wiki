@@ -344,7 +344,7 @@ Find below the conversion chart for each available representation of a polytonic
 ## Default characters
 
 | Label                         | Greek      | Beta code | Transliteration | Modified translit. (enabled option) |
-| :------------------- -------- | :--------- | :-------- | :-------------- | :---------------------------------- |
+| :---------------------------- | :--------- | :-------- | :-------------- | :---------------------------------- |
 | Alpha                         | `Α` `a`    | `A` `a`   | `A` `a`         |                                     |
 | Beta                          | `Β` `b`    | `B` `b`   | `B` `b`         |                                     |
 | Gamma                         | `Γ` `γ`    | `G` `g`   | `G` `g`         |                                     |
