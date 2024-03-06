@@ -369,18 +369,18 @@ Find below the conversion chart for each available representation of a polytonic
 | Chi                              | `Χ` `χ`    | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`            |
 | Psi                              | `Ψ` `ψ`    | `Y` `y`   | `Ps` `ps`       |                                     |
 | Omega                            | `Ω` `ω`    | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`     |
-| Question mark                    | `U+037E ;` | `;`       | `?`             |                                     |
-| Ano teleia                       | `U+0387 ·` | `:`       | `;`             |                                     |
-| Smooth breathing                 | `U+0313 ◌̓` | `)`       | ` `[^2]         |                                     |
-| Rough breathing                  | `U+0314 ◌̔` | `(`       | `H h`           |                                     |
-| Acute accent ('oxia' or 'tonos') | `U+0301 ◌́` | `/`       | `U+0301 ◌́ `     |                                     |
-| Perispomenon                     | `U+0342 ◌͂` | `=`       | `U+0303 ◌̃ `     |                                     |
-| Grave accent ('varia')           | `U+0300 ◌̀` | `\`       | `U+0300 ◌̀ `     |                                     |
-| Diaeresis                        | `U+0308 ◌̈` | `+`       | `U+0308 ◌̈ `     |                                     |
-| Iota subscript                   | `U+0345 ◌ͅ` | `\|`      | `U+0327 ◌̧`      |                                     |
-| Dot below                        | `U+0323 ◌̣` | `?`       | `U+0323 ◌̣`      |                                     |
-| Macron                           | `U+0304 ◌̄` | `%26`     | `U+0304 ◌̄`      |                                     |
-| Breve                            | `U+0306 ◌̆` | `%27`     | `U+0306 ◌̆`      |                                     |
+| Question mark                    | `U+037E ;` | `;`       | `?`             |                                     |
+| Ano teleia                       | `U+0387 ·` | `:`       | `;`             |                                     |
+| Smooth breathing                 | `U+0313 ◌̓` | `)`       | ` `[^2]         |                                     |
+| Rough breathing                  | `U+0314 ◌̔` | `(`       | `H h`           |                                     |
+| Acute accent ('oxia' or 'tonos') | `U+0301 ◌́` | `/`       | `U+0301 ◌́ `     |                                     |
+| Perispomenon                     | `U+0342 ◌͂` | `=`       | `U+0303 ◌̃ `     |                                     |
+| Grave accent ('varia')           | `U+0300 ◌̀` | `\`       | `U+0300 ◌̀ `     |                                     |
+| Diaeresis                        | `U+0308 ◌̈` | `+`       | `U+0308 ◌̈ `     |                                     |
+| Iota subscript                   | `U+0345 ◌ͅ` | `\|`      | `U+0327 ◌̧`      |                                     |
+| Dot below                        | `U+0323 ◌̣` | `?`       | `U+0323 ◌̣`      |                                     |
+| Macron                           | `U+0304 ◌̄` | `%26`     | `U+0304 ◌̄`      |                                     |
+| Breve                            | `U+0306 ◌̆` | `%27`     | `U+0306 ◌̆`      |                                     |
 
 ---
 
