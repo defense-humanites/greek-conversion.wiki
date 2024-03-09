@@ -258,7 +258,7 @@ toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // h
 **`Preset.ISO`**
 
 </td>
-<td>ISO 843 (1997) &mdash; Type 1 (Transliteration)</td>
+<td>ISO 843 (1997) &mdash; type 1 (transliteration)</td>
 </tr>
 <tr>
 <td colspan=3>
