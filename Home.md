@@ -401,7 +401,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Delta                         | `Δ` `δ`    | `D` `d`   | `D` `d`         |                                     |
 | Epsilon                       | `Ε` `ε`    | `E` `e`   | `E` `e`         |                                     |
 | Zeta                          | `Ζ` `ζ`    | `Z` `z`   | `Z` `z`         |                                     |
-| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** (eta_i) **`Ê/Î` `ê/î`** `(useCxOverMacron)` |
+| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** `(eta_i)`, **`Ê/Î` `ê/î`** `(useCxOverMacron)` |
 | Theta                         | `Θ` `θ`    | `Q` `q`   | `Th` `th`       |                                     |
 | Iota                          | `Ι` `ι`    | `I` `i`   | `I` `i`         |                                     |
 | Kappa                         | `Κ` `κ`    | `K` `k`   | `K` `k`         |                                     |
