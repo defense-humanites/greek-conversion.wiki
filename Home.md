@@ -236,7 +236,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 
 // Example
 
-toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // huïkòn páschein
+toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // hyïkòn páschein
 ```
 
 </td>
@@ -396,12 +396,12 @@ Find below the conversion chart for each available representation of a polytonic
 | Label                         | Greek      | Beta code | Transliteration | Modified translit. (enabled option) |
 | :---------------------------- | :--------- | :-------- | :-------------- | :---------------------------------- |
 | Alpha                         | `Α` `a`    | `A` `a`   | `A` `a`         |                                     |
-| Beta                          | `Β` `b`    | `B` `b`   | `B` `b`         |                                     |
+| Beta                          | `Β` `b`    | `B` `b`   | `B` `b`         | **`V` `v`** `(beta_v)`              |
 | Gamma                         | `Γ` `γ`    | `G` `g`   | `G` `g`         |                                     |
 | Delta                         | `Δ` `δ`    | `D` `d`   | `D` `d`         |                                     |
 | Epsilon                       | `Ε` `ε`    | `E` `e`   | `E` `e`         |                                     |
 | Zeta                          | `Ζ` `ζ`    | `Z` `z`   | `Z` `z`         |                                     |
-| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ê` `ê`** `(useCxOverMacron)`     |
+| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** (eta_i) **`Ê/Î` `ê/î`** `(useCxOverMacron)` |
 | Theta                         | `Θ` `θ`    | `Q` `q`   | `Th` `th`       |                                     |
 | Iota                          | `Ι` `ι`    | `I` `i`   | `I` `i`         |                                     |
 | Kappa                         | `Κ` `κ`    | `K` `k`   | `K` `k`         |                                     |
@@ -415,7 +415,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Sigma                         | `Σ` `σ/ϛ`  | `S` `s`   | `S` `s`         |                                     |
 | Tau                           | `Τ` `τ`    | `T` `t`   | `T` `t`         |                                     |
 | Upsilon                       | `Υ` `υ`    | `U` `u`   | `U` `u`         | **`Y` `y`** `(upsilon_y)`[^1]       |
-| Phi                           | `Φ` `φ`    | `F` `f`   | `Ph` `ph`       |                                     |
+| Phi                           | `Φ` `φ`    | `F` `f`   | `Ph` `ph`       | **`F` `f`** `(phi_f)`               |
 | Chi                           | `Χ` `χ`    | `X` `x`   | `Ch` `ch`       | **`Kh` `kh`** `(chi_kh)`            |
 | Psi                           | `Ψ` `ψ`    | `Y` `y`   | `Ps` `ps`       |                                     |
 | Omega                         | `Ω` `ω`    | `W` `w`   | `Ō` `ō`         | **`Ô` `ô`** `(useCxOverMacron)`     |
