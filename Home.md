@@ -431,7 +431,7 @@ Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO` (defaults to: `
 > [!WARNING]
 > This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-Alters the mapping so that letters with a macron (like long vowels 'η' and 'ω') are written with a circumflex. 
+Alters the mapping so that letters with a macron (like long vowels eta and omega) are written with a circumflex. 
 
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
