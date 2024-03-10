@@ -337,7 +337,7 @@ toTransliteration(
 </tr>
 </table>
 
-# Conversion presets
+# Conversion options
 
 Find below the expected behavior for each conversion option.
 
