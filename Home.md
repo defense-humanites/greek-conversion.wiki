@@ -422,27 +422,31 @@ Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
 
 ## `transliterationStyle`
 
-### setCoronisStyle
+### `setCoronisStyle`
 
 Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO` (defaults to: `PSILI`).
 
-### useCxOverMacron
+### `useCxOverMacron`
 
 > [!WARNING]
 > This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-Alters the mapping so that letters with a macron (like long vowels 'η' & 'ω') are written with a circumflex. 
+Alters the mapping so that letters with a macron (like long vowels 'η' and 'ω') are written with a circumflex. 
 
-### beta_v, eta_i, xi_ks, phi_f, chi_kh
+### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
 > This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-Al
+Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
+
+### `rho_rh`
+
+Always outputs 'rh' for a rho at the beginning of a word or 'rrh' for a double rho.
 
 ## `additionalChars`
 
-...
+Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
 
 # Conversion chart
 
