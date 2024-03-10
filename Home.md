@@ -129,7 +129,7 @@ toGreek(
 > - support rules that are not governed by a predictable law:
 >   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
 >   2. remove iota adscript occurrences (generally undifferentiated from the 'Greek Small Letter Iota');
-> - transliterate greek numerals (planned for **v0.13** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
+> - transliterate greek numerals (planned for **v0.14** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
 <table>
 <tr>
@@ -174,9 +174,20 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 // Example
 
 toTransliteration(
-  'τί τοῦδ’ ἂν εὕρημ’ ηὗρον εὐτυχέστερον;',  // ti toud’ an heurēm’
-  KeyType.GREEK, Preset.ALA_LC               // hēuron eutychesteron?
+  'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
+  'μακαριότητα πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.',
+  KeyType.GREEK, Preset.ALA_LC
 )
+
+// Outputs: Hōn hē sophia paraskeuazetai eis tēn tou holou biou
+// makariotēta poly megiston estin hē tēs philias ktēsis.
+
+toTransliteration(
+  'ἄλαϲτα δὲ ϝέργα πάθον κακὰ μηϲαμένοι',
+  KeyType.GREEK, Preset.ALA_LC
+)
+
+// Outputs: alasta de werga pathon kaka mēsamenoi
 ```
 
 </td>
@@ -236,7 +247,21 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 
 // Example
 
-toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // hyïkòn páschein
+toTransliteration(
+  'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
+  'μακαριότητα πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.',
+  KeyType.GREEK, Preset.BNF
+)
+
+// Outputs: Hō̃n hē sophía paraskeuázetai eis tḕn toũ hólou bíou
+// makariótēta polỳ mégistón estin hē tē̃s philías ktē̃sis.
+
+toTransliteration(
+  'ἄλαϲτα δὲ ϝέργα πάθον κακὰ μηϲαμένοι',
+  KeyType.GREEK, Preset.BNF
+)
+
+// Outputs: álacta dè wérga páthon kakà mēcaménoi
 ```
 
 </td>
@@ -291,6 +316,13 @@ toTransliteration(
 
 // Outputs: Hō̃n hī sofía paraskeuázetai eis tī̀n toũ hólou víou
 // makariótīta polỳ mégistón estin hī tī̃s filías ktī̃sis.
+
+toTransliteration(
+  'ἄλαϲτα δὲ ϝέργα πάθον κακὰ μηϲαμένοι',
+  KeyType.GREEK, Preset.ISO
+)
+
+// Outputs: álasta dè wérga páthon kakà mīsaménoi
 ```
 
 </td>
@@ -336,9 +368,20 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 // Example
 
 toTransliteration(
-  'alaϲta de ϝerga pathon kaka mēϲamenoi',  // alaϲta de ϝerga pathon
-  KeyType.GREEK, Preset.SBL                 // kaka mēϲamenoi
+  'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
+  'μακαριότητα πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.',
+  KeyType.GREEK, Preset.SBL
 )
+
+// Outputs: Hōn hē sophia paraskeuazetai eis tēn tou holou biou
+// makariotēta poly megiston estin hē tēs philias ktēsis.
+
+toTransliteration(
+  'ἄλαϲτα δὲ ϝέργα πάθον κακὰ μηϲαμένοι',
+  KeyType.GREEK, Preset.SBL
+)
+
+// Outputs: alaϲta de ϝerga pathon kaka mēϲamenoi
 ```
 
 </td>
@@ -401,7 +444,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Delta                         | `Δ` `δ`    | `D` `d`   | `D` `d`         |                                     |
 | Epsilon                       | `Ε` `ε`    | `E` `e`   | `E` `e`         |                                     |
 | Zeta                          | `Ζ` `ζ`    | `Z` `z`   | `Z` `z`         |                                     |
-| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** `(eta_i)`, **`Ê/Î` `ê/î`** `(useCxOverMacron)` |
+| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** `(eta_i)`\n**`Ê/Î` `ê/î`** `(useCxOverMacron)` |
 | Theta                         | `Θ` `θ`    | `Q` `q`   | `Th` `th`       |                                     |
 | Iota                          | `Ι` `ι`    | `I` `i`   | `I` `i`         |                                     |
 | Kappa                         | `Κ` `κ`    | `K` `k`   | `K` `k`         |                                     |
