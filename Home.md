@@ -341,41 +341,41 @@ toTransliteration(
 
 Find below the expected behavior for each conversion option.
 
-## `removeDiacritics?: boolean`
+## `removeDiacritics`
 
 ...
 
-## `removeExtraWhitespace?: boolean`
+## `removeExtraWhitespace`
 
 ...
 
-## `betaCodeStyle?: object`
+## `betaCodeStyle`
 
-### `useTLGStyle?: boolean`
-
-...
-
-## `greekStyle?: object`
-
-### `disableBetaVariant?: boolean`
+### `useTLGStyle`
 
 ...
 
-### `useGreekQuestionMark?: boolean`
+## `greekStyle`
+
+### `disableBetaVariant`
 
 ...
 
-### `useLunateSigma?: boolean`
+### `useGreekQuestionMark`
 
 ...
 
-## `transliterationStyle?: object`
+### `useLunateSigma`
+
+...
+
+## `transliterationStyle`
 
 ### ...
 
 ...
 
-## `additionalChars?: AdditionalChar[] | AdditionalChar`
+## `additionalChars`
 
 ...
 
