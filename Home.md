@@ -45,7 +45,7 @@ The library provides a number of presets that follow some of the main conversion
 ```ts
 // Corresponding `IConversionOptions`
 
-{ useAdditionalChars: AdditionalChar.ALL }
+{ additionalChars: AdditionalChar.ALL }
 
 // Example
 
@@ -101,10 +101,10 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
 // Corresponding `IConversionOptions`
 
 {
-  setBetaCodeStyle: {
+  betaCodeStyle: {
     useTLGStyle: true
   },
-  useAdditionalChars: AdditionalChar.ALL
+  additionalChars: AdditionalChar.ALL
 }
 
 // Example
@@ -162,12 +162,12 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 
 {
   removeDiacritics: true,
-  setTransliterationStyle: {
+  transliterationStyle: {
     rho_rh: true,
     upsilon_y: true,
     lunatesigma_s: true
   },
-  useAdditionalChars: [
+  additionalChars: [
     AdditionalChar.DIGAMMA,
     AdditionalChar.ARCHAIC_KOPPA,
     AdditionalChar.LUNATE_SIGMA
@@ -221,8 +221,13 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
 // Corresponding `IConversionOptions`
 
 {
-  removeDiacritics: false,
-  useAdditionalChars: [
+  greekStyle: {
+    useGreekQuestionMark: true
+  },
+  transliterationStyle: {
+    upsilon_y: Preset.ISO
+  },
+  additionalChars: [
     AdditionalChar.DIGAMMA,
     AdditionalChar.YOT,
     AdditionalChar.LUNATE_SIGMA,
@@ -267,15 +272,15 @@ toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // h
 // Corresponding `IConversionOptions`
 
 {
-  removeDiacritics: false,
-  setTransliterationStyle: {
+  transliterationStyle: {
+    setCoronisStyle: Coronis.APOSTROPHE,
     beta_v: true,
     eta_i: true,
     phi_f: true,
-    upsilon_y: true,
+    upsilon_y: Preset.ISO,
     lunatesigma_s: true
   },
-  useAdditionalChars: [
+  additionalChars: [
     AdditionalChar.DIGAMMA,
     AdditionalChar.YOT,
     AdditionalChar.LUNATE_SIGMA
@@ -319,7 +324,7 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 
 {
   removeDiacritics: true,
-  setTransliterationStyle: {
+  transliterationStyle: {
     rho_rh: true,
     upsilon_y: true
   }
@@ -433,7 +438,7 @@ Find below the conversion chart for each available representation of a polytonic
 ## Additional characters
 
 > [!NOTE]
-> Enable additional characters by setting the **`useAdditionalChars?: AdditionalChar[] | AdditionalChar`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with `AdditionalChar.ALL`.
+> Enable additional characters by setting the **`additionalChars?: AdditionalChar[] | AdditionalChar`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with `AdditionalChar.ALL`.
 
 | Label (`AdditionalChar`)        | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
 | :----------------------------   | :---------- | :--------  | :-------------- | :---------------------------------------- |
@@ -449,14 +454,14 @@ Find below the conversion chart for each available representation of a polytonic
 
 ```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
-  useAdditionalChars: AdditionalChar.LUNATE_SIGMA
+  additionalChars: AdditionalChar.LUNATE_SIGMA
 }) // ἍΓΙΟϹ
 
 toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
-  useAdditionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
+  additionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
 }) // basilhvos, diϳos
 
 toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
-  useAdditionalChars: AdditionalChar.ALL
+  additionalChars: AdditionalChar.ALL
 }) // c̄, q, s̄
 ```
