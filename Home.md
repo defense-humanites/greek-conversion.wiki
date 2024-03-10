@@ -337,6 +337,48 @@ toTransliteration(
 </tr>
 </table>
 
+# Conversion presets
+
+Find below the expected behavior for each conversion option.
+
+## `removeDiacritics?: boolean`
+
+...
+
+## `removeExtraWhitespace?: boolean`
+
+...
+
+## `betaCodeStyle?: object`
+
+### `useTLGStyle?: boolean`
+
+...
+
+## `greekStyle?: object`
+
+### `disableBetaVariant?: boolean`
+
+...
+
+### `useGreekQuestionMark?: boolean`
+
+...
+
+### `useLunateSigma?: boolean`
+
+...
+
+## `transliterationStyle?: object`
+
+### ...
+
+...
+
+## `additionalChars?: AdditionalChar[] | AdditionalChar`
+
+...
+
 # Conversion chart
 
 Find below the conversion chart for each available representation of a polytonic greek string:
