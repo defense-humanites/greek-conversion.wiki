@@ -394,23 +394,23 @@ Find below the expected behavior for each conversion option.
 
 ## `removeDiacritics`
 
-...
+Removes diacritical marks according to input type.
 
 ## `removeExtraWhitespace`
 
-...
+Removes multiple spaces, line breaks *et cætera*.
 
 ## `betaCodeStyle`
 
 ### `useTLGStyle`
 
-...
+Outputs **Thesaurus Linguae Graecae** beta code (`Preset.TLG` is a shortcut for this).
 
 ## `greekStyle`
 
 ### `disableBetaVariant`
 
-...
+Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-quality typesetting.
 
 ### `useGreekQuestionMark`
 
@@ -444,7 +444,7 @@ Find below the conversion chart for each available representation of a polytonic
 | Delta                         | `Δ` `δ`    | `D` `d`   | `D` `d`         |                                     |
 | Epsilon                       | `Ε` `ε`    | `E` `e`   | `E` `e`         |                                     |
 | Zeta                          | `Ζ` `ζ`    | `Z` `z`   | `Z` `z`         |                                     |
-| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** `(eta_i)`\n**`Ê/Î` `ê/î`** `(useCxOverMacron)` |
+| Eta                           | `Η` `η`    | `H` `h`   | `Ē` `ē`         | **`Ī` `ī`** `(eta_i)`<br>**`Ê/Î` `ê/î`** `(useCxOverMacron)` |
 | Theta                         | `Θ` `θ`    | `Q` `q`   | `Th` `th`       |                                     |
 | Iota                          | `Ι` `ι`    | `I` `i`   | `I` `i`         |                                     |
 | Kappa                         | `Κ` `κ`    | `K` `k`   | `K` `k`         |                                     |
