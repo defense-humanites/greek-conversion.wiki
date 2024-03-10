@@ -398,13 +398,13 @@ Removes diacritical marks according to input type.
 
 ## `removeExtraWhitespace`
 
-Removes multiple spaces, line breaks *et cætera*.
+Removes multiple spaces, multiple line breaks *et cætera*.
 
 ## `betaCodeStyle`
 
 ### `useTLGStyle`
 
-Outputs **Thesaurus Linguae Graecae** beta code (`Preset.TLG` is a shortcut for this).
+Outputs *Thesaurus Linguae Graecae* beta code (`Preset.TLG` is a shortcut for this).
 
 ## `greekStyle`
 
@@ -414,17 +414,31 @@ Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-qu
 
 ### `useGreekQuestionMark`
 
-...
+Outputs greek question marks ';' [U+037E] rather than regular semicolons.
 
 ### `useLunateSigma`
 
-...
+Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
 
 ## `transliterationStyle`
 
-### ...
+### setCoronisStyle
 
-...
+Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO` (defaults to: `PSILI`).
+
+### useCxOverMacron
+
+> [!WARNING]
+> This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+
+Alters the mapping so that letters with a macron (like long vowels 'η' & 'ω') are written with a circumflex. 
+
+### beta_v, eta_i, xi_ks, phi_f, chi_kh
+
+> [!WARNING]
+> This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+
+Al
 
 ## `additionalChars`
 
