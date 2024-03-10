@@ -50,7 +50,7 @@ The library provides a number of presets that follow some of the main conversion
 // Example
 
 toGreek(
-  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,' +
+  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r, ' +
   'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
   KeyType.BETA_CODE, Preset.MODERN_BC
 )
@@ -70,9 +70,6 @@ This beta code flavor follows essentially the guidelines defined by the [*Thesau
 2. diacritical marks are always placed after the letter that carries them.
 
 ### TLG
-
-> [!WARNING]
-> This is NOT IMPLEMENTED YET (planned for **v0.14**).
 
 <table>
 <tr>
@@ -110,7 +107,7 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
 // Example
 
 toGreek(
-  '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,' +
+  '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R, ' +
   'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
   KeyType.BETA_CODE, Preset.TLG
 )
@@ -248,9 +245,6 @@ toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // h
 
 ### ISO 843 (1997)
 
-> [!WARNING]
-> This is NOT IMPLEMENTED YET (planned for **v0.13**).
-
 <table>
 <tr>
 <th>Use</th>
@@ -288,6 +282,15 @@ toTransliteration('ὑϊκὸν πάσχειν', KeyType.GREEK, Preset.BNF) // h
 }
 
 // Example
+
+toTransliteration(
+  'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
+  'μακαριότητα πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.',
+  KeyType.GREEK, Preset.ISO
+)
+
+// Outputs: Hō̃n hī sofía paraskeuázetai eis tī̀n toũ hólou víou
+// makariótīta polỳ mégistón estin hī tī̃s filías ktī̃sis.
 ```
 
 </td>
