@@ -207,8 +207,11 @@ Upcoming (planned for v0.14).
 
 ### BNF
 
+> [!TIP]
+> You should use the [ISO 843 (1997)](#iso-843-1997) preset for modern Greek.
+
 > [!IMPORTANT]
-> This preset is an adaptation of the `ISO 843 (1997)` norm that handles special cases not covered by this norm. It also defines alternatives to the ISO transliteration when divergent forms can coexist. This implementation uses the alternative forms for ancient Greek (see reference, rule 2. n. 1). While the reference defines an 'ISO form' and a 'reference form', this implementation returns a unique form.
+> This implementation uses the alternative forms for Ancient Greek (see reference, rule 2. n. 1). While the reference defines an 'ISO form' and a 'reference form', this implementation returns a unique form.
 
 > [!NOTE]
 > The current implementation doesn't support rules numbered 4.1.1., 4.1.2., 4.3. n. 4 & 7.
@@ -228,7 +231,7 @@ Upcoming (planned for v0.14).
 </td>
 <td>
 
-Bibliothèque nationale de France (**Ancient Greek**)
+Bibliothèque nationale de France &mdash; adapted from the `ISO 843 (1997)` standard with particular attention to special cases. (**Ancient Greek**)
 
 </td>
 <td>
