@@ -420,11 +420,11 @@ Find below the expected behavior for each conversion option.
 
 ## `removeDiacritics`
 
-Removes diacritical marks according to input type.
+**`boolean`** Removes diacritical marks according to input type.
 
 ## `removeExtraWhitespace`
 
-Removes multiple spaces, multiple line breaks *et cætera*.
+**`boolean`** Removes multiple spaces, multiple line breaks *et cætera*.
 
 ## `betaCodeStyle`
 
@@ -433,52 +433,77 @@ Removes multiple spaces, multiple line breaks *et cætera*.
 > [!TIP]
 > To input *Thesaurus Linguae Graecae* beta code, you must use the `KeyType` value `TLG_BETA_CODE`.<br>e. g. `toGreek('*QOUKUDI/DHS', KeyType.TLG_BETA_CODE) // Θουκυδίδης`
 
-Outputs *Thesaurus Linguae Graecae* beta code (`Preset.TLG` is a shortcut for this).
+**`boolean`** Outputs *Thesaurus Linguae Graecae* beta code (`Preset.TLG` is a shortcut for this).
 
 ## `greekStyle`
 
 ### `disableBetaVariant`
 
-Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-quality typesetting.
+**`boolean`** Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-quality typesetting.
 
 ### `useGreekQuestionMark`
 
-Outputs greek question marks ';' [U+037E] rather than regular semicolons.
+**`boolean`** Outputs greek question marks ';' [U+037E] rather than regular semicolons.
 
 ### `useLunateSigma`
 
-Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
+**`boolean`** Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
 
 ## `transliterationStyle`
 
 ### `setCoronisStyle`
 
-Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO` (defaults to: `PSILI`).
+**`Coronis` (defaults to: `Coronis.PSILI`)** Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO`.
 
 ### `useCxOverMacron`
 
 > [!WARNING]
 > This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-Alters the mapping so that letters with a macron (like long vowels eta and omega) are written with a circumflex. 
+**`boolean`** Alters the mapping so that letters with a macron (like long vowels eta and omega) are written with a circumflex. 
 
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
 > This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
+**`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
 ### `rho_rh`
 
-Always outputs 'rh' for a rho at the beginning of a word or 'rrh' for a double rho.
+**`boolean`** Always outputs 'rh' for a rho at the beginning of a word or 'rrh' for a double rho.
+
+### Examples
+
+```ts
+const style = { transliterationStyle: { rho_rh: true } }
+
+toTransliteration('*RO/DOS', KeyType.TLG_BETA_CODE, style) // Rhódos
+toTransliteration('polúrrizos', KeyType.TRANSLITERATION, style) // polúrrhizos
+```
 
 ## `additionalChars`
 
 > [!NOTE]
-> See the [additional characters](#additional-characters) section below for more details.
+> See the [additional characters](#additional-characters) section below for the list of additional characters.
 
-Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
+**`AdditionalChar[] | AdditionalChar`** Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
+
+### Examples
+
+```ts
+toGreek('A(/GIOS3', KeyType.BETA_CODE, {
+  additionalChars: AdditionalChar.LUNATE_SIGMA
+}) // ἍΓΙΟϹ
+
+toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
+  additionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
+}) // basilhvos, diϳos
+
+toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
+  additionalChars: AdditionalChar.ALL
+}) // c̄, q, s̄
+```
 
 # Conversion chart
 
@@ -534,7 +559,7 @@ Find below the conversion chart for each available representation of a polytonic
 ## Additional characters
 
 > [!NOTE]
-> Enable additional characters by setting the **`additionalChars?: AdditionalChar[] | AdditionalChar`** property from **IConversionOptions**. Note that you can enable all the additional characters at once with `AdditionalChar.ALL`.
+> See the [`additionalChars`](#additionalChars) section above for the use of additional characters.
 
 | Label (`AdditionalChar`)        | Greek       | Beta code  | Transliteration | Modified translit. (enabled option)       |
 | :----------------------------   | :---------- | :--------  | :-------------- | :---------------------------------------- |
@@ -545,19 +570,3 @@ Find below the conversion chart for each available representation of a polytonic
 | Koppa (`KOPPA`)                 | `Ϟ` `ϟ`     | `*#1` `#1` | `Q` `q`         |                                           |
 | Archaic koppa (`ARCHAIC_KOPPA`) | `Ϙ` `ϙ`     | `*#3` `#3` | `Ḳ` `ḳ`         |                                           |
 | Sampi (`SAMPI`)                 | `Ϡ` `ϡ`     | `*#5` `#5` | `S̄` `s̄`         | **`Ŝ` `ŝ`** `(useCxOverMacron)`           |
-
-### Examples
-
-```ts
-toGreek('A(/GIOS3', KeyType.BETA_CODE, {
-  additionalChars: AdditionalChar.LUNATE_SIGMA
-}) // ἍΓΙΟϹ
-
-toBetaCode('βασιληϝος, διϳος', KeyType.GREEK, {
-  additionalChars: [AdditionalChar.DIGAMMA, AdditionalChar.YOT]
-}) // basilhvos, diϳos
-
-toTransliteration('ϛ, ϟ, ϡ', KeyType.GREEK, {
-  additionalChars: AdditionalChar.ALL
-}) // c̄, q, s̄
-```
