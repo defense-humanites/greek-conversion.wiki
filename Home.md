@@ -149,7 +149,7 @@ toGreek(
 </td>
 <td>
 
-American Library Association – Library of Congress (**Ancient and Medieval Greek**)
+American Library Association – Library of Congress (**Ancient and Medieval Greek, before 1454**)
 
 </td>
 <td>
