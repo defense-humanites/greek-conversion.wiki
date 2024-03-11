@@ -4,6 +4,7 @@ The documents listed below have been consulted but it doesn't necessarily mean t
 * [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf)
 ### Transliteration
 * [ISO 843 (1997)](https://cdn.standards.iteh.ai/samples/5215/ebfdc4425f834833a5fe07c44f2dca79/ISO-843-1997.pdf)
+* (gr) [ELOT 743 (2001)](https://sete.gr/files/Media/Egkyklioi/040707Latin-Greek.pdf)
 * (fr) [Translittération du grec - BNF](https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec)
 * [ALA-LC Romanization Tables](https://www.loc.gov/catdir/cpso/romanization/greek.pdf)
 * [The SBL handbook of style (second edition)](https://archive.org/details/sblhandbookofsty0000unse_g7i4/)
