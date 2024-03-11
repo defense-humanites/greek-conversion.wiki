@@ -462,6 +462,19 @@ Find below the expected behavior for each conversion option.
 
 **`boolean`** Alters the mapping so that letters with a macron (like long vowels eta and omega) are written with a circumflex. 
 
+```ts
+const style = { transliterationStyle: { useCxOverMacron: true } }
+
+toTransliteration('Ὁπλίτης', KeyType.GREEK, style) // Hoplítês
+toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style) // Hoplítês
+
+// Illustration of the warning above
+
+toGreek('Hoplítēs', KeyType.TRANSLITERATION, style) // ✗ Ὁπλίτε̄ς
+toGreek('Hoplítês', KeyType.TRANSLITERATION, style) // ✓ Ὁπλίτης
+toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ Ὁπλίτης
+```
+
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
@@ -478,6 +491,7 @@ toTransliteration('barbarós', KeyType.TRANSLITERATION, style) // varvarós
 // Illustration of the warning above
 
 toGreek('barbarós', KeyType.TRANSLITERATION, style) // ✗ bαρbαρός
+toGreek('varvarós', KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
 toGreek(toTransliteration('barbarós', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
 ```
 
