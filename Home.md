@@ -203,7 +203,7 @@ toTransliteration(
 
 ### ALA-LC (modern)
 
-Upcoming (planned for v0.14).
+Upcoming (planned for **v0.14**).
 
 ### BNF
 
@@ -425,7 +425,7 @@ Find below the expected behavior for each conversion option.
 ```ts
 const style = { removeDiacritics: true }
 
-toGreek('anthrōpos', KeyType.TRANSLITERATION, style) // ανθρωπος
+toGreek('ánthrōpos', KeyType.TRANSLITERATION, style) // ανθρωπος
 toTransliteration('εὐδαίμων', KeyType.GREEK, style) // eudaimōn
 ```
 
