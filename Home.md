@@ -302,7 +302,7 @@ toTransliteration(
 </td>
 <td>
 
-ISO 843 (1997) &mdash; Type 1 (transliteration) (**Classic and Modern Greek**)
+ISO 843 (1997) &mdash; Type 1 (transliteration) (**Ancient and Modern Greek**)
 
 </td>
 </tr>
@@ -366,7 +366,7 @@ toTransliteration(
 **`Preset.SBL`**
 
 </td>
-<td>Society of Biblical Literature</td>
+<td>Society of Biblical Literature (**Ancient Greek**)</td>
 <td>
 
 https://archive.org/details/sblhandbookofsty0000unse_g7i4/
