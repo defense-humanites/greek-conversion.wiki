@@ -132,7 +132,7 @@ toGreek(
 > - support rules that are not governed by a predictable law:
 >   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
 >   2. remove iota adscript occurrences (generally undifferentiated from the 'Greek Small Letter Iota');
-> - transliterate greek numerals (planned for **v0.14** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
+> - transliterate greek numerals (planned for **v0.15** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
 <table>
 <tr>
@@ -203,7 +203,7 @@ toTransliteration(
 
 ### ALA-LC (modern)
 
-Upcoming.
+Upcoming (planned for v0.14).
 
 ### BNF
 
