@@ -1,5 +1,5 @@
 ## References for conversion
-The documents listed below have been consulted but it doesn't necessarily mean that this project follows their recommendations.
+The documents listed below have been consulted but it doesn't necessarily mean that this project implements them.
 ### Beta code
 * [TLG Beta Code Quick Reference Guide](https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf)
 ### Transliteration
