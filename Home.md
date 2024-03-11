@@ -137,11 +137,7 @@ toGreek(
 <table>
 <tr>
 <th>Use</th>
-<th>
-
-Description / **scope**
-
-</th>
+<th>Description (scope)</th>
 <th>Reference</th>
 </tr>
 <tr>
@@ -153,7 +149,7 @@ Description / **scope**
 </td>
 <td>
 
-American Library Association – Library of Congress / **Ancient and Medieval Greek**
+American Library Association – Library of Congress (**Ancient and Medieval Greek**)
 
 </td>
 <td>
@@ -220,11 +216,7 @@ Upcoming.
 <table>
 <tr>
 <th>Use</th>
-<th>
-
-Description / **scope**
-
-</th>
+<th>Description (scope)</th>
 <th>Reference</th>
 </tr>
 <tr>
@@ -236,7 +228,7 @@ Description / **scope**
 </td>
 <td>
 
-Bibliothèque nationale de France / **Ancient Greek**
+Bibliothèque nationale de France (**Ancient Greek**)
 
 </td>
 <td>
@@ -296,11 +288,7 @@ toTransliteration(
 <table>
 <tr>
 <th>Use</th>
-<th>
-
-Description / **scope**
-
-</th>
+<th>Description (scope)</th>
 </tr>
 <tr>
 <tr>
@@ -311,7 +299,7 @@ Description / **scope**
 </td>
 <td>
 
-ISO 843 (1997) &mdash; type 1 (transliteration) / **Classic and Modern Greek**
+ISO 843 (1997) &mdash; type 1 (transliteration) (**Classic and Modern Greek**)
 
 </td>
 </tr>
