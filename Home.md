@@ -469,11 +469,21 @@ Find below the expected behavior for each conversion option.
 
 **`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
+```ts
+const style = { transliterationStyle: { beta_v: true } }
+
+toTransliteration('βαρϐαρός', KeyType.GREEK, style) // varvarós
+toTransliteration('barbarós', KeyType.TRANSLITERATION, style) // varvarós
+
+// Illustration of the warning above
+
+toGreek('barbarós', KeyType.TRANSLITERATION, style) // ✗ bαρbαρός
+toGreek(toTransliteration('barbarós', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
+```
+
 ### `rho_rh`
 
 **`boolean`** Always outputs 'rh' for a rho at the beginning of a word or 'rrh' for a double rho.
-
-### Examples
 
 ```ts
 const style = { transliterationStyle: { rho_rh: true } }
@@ -488,8 +498,6 @@ toTransliteration('polúrrizos', KeyType.TRANSLITERATION, style) // polúrrhizos
 > See the [additional characters](#additional-characters) section below for the list of additional characters.
 
 **`AdditionalChar[] | AdditionalChar`** Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
-
-### Examples
 
 ```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
