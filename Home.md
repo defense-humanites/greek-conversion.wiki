@@ -302,7 +302,7 @@ toTransliteration(
 </td>
 <td>
 
-ISO 843 (1997) &mdash; type 1 (transliteration) (**Classic and Modern Greek**)
+ISO 843 (1997) &mdash; Type 1 (transliteration) (**Classic and Modern Greek**)
 
 </td>
 </tr>
