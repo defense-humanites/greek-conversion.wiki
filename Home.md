@@ -430,6 +430,9 @@ Removes multiple spaces, multiple line breaks *et cætera*.
 
 ### `useTLGStyle`
 
+> [!TIP]
+> To input *Thesaurus Linguae Graecae* beta code, you must use the `KeyType` value `TLG_BETA_CODE`.<br>e. g. `toGreek('*QOUKUDI/DHS', KeyType.TLG_BETA_CODE) // Θουκυδίδης`
+
 Outputs *Thesaurus Linguae Graecae* beta code (`Preset.TLG` is a shortcut for this).
 
 ## `greekStyle`
@@ -471,6 +474,9 @@ Alters the mapping so that letters named in the left side of the option (beta, e
 Always outputs 'rh' for a rho at the beginning of a word or 'rrh' for a double rho.
 
 ## `additionalChars`
+
+> [!NOTE]
+> See the [additional characters](#additional-characters) section below for more details.
 
 Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
 
