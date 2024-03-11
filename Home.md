@@ -125,7 +125,7 @@ toGreek(
 ### ALA-LC
 
 > [!TIP]
-> See also [ALA-LC (modern)](#modern) for modern Greek.
+> See also [ALA-LC (modern)](#ALA-LC (modern)) for modern Greek.
 
 > [!NOTE]
 > The current implementation doesn't:
@@ -207,7 +207,7 @@ toTransliteration(
 
 ### ALA-LC (modern)
 
-Upcoming
+Upcoming.
 
 ### BNF
 
