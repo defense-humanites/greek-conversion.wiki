@@ -125,7 +125,7 @@ toGreek(
 ### ALA-LC
 
 > [!TIP]
-> See also [ALA-LC (modern)](#ala-lc-modern) for modern Greek.
+> See [ALA-LC (modern)](#ala-lc-modern) for modern Greek.
 
 > [!NOTE]
 > The current implementation doesn't:
