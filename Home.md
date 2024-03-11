@@ -366,7 +366,11 @@ toTransliteration(
 **`Preset.SBL`**
 
 </td>
-<td>Society of Biblical Literature (**Ancient Greek**)</td>
+<td>
+
+Society of Biblical Literature (**Ancient Greek**)
+
+</td>
 <td>
 
 https://archive.org/details/sblhandbookofsty0000unse_g7i4/
