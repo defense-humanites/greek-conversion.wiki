@@ -124,6 +124,9 @@ toGreek(
 
 ### ALA-LC
 
+> [!TIP]
+> See also [ALA-LC (modern)](#modern) for modern Greek.
+
 > [!NOTE]
 > The current implementation doesn't:
 > - support rules that are not governed by a predictable law:
@@ -134,7 +137,7 @@ toGreek(
 <table>
 <tr>
 <th>Use</th>
-<th>Description</th>
+<th>Description / **scope**</th>
 <th>Reference</th>
 </tr>
 <tr>
@@ -144,7 +147,7 @@ toGreek(
 **`Preset.ALA_LC`**
 
 </td>
-<td>American Library Association – Library of Congress</td>
+<td>American Library Association – Library of Congress / **Ancient and Medieval Greek**</td>
 <td>
 
 https://www.loc.gov/catdir/cpso/romanization/greek.pdf
@@ -194,6 +197,10 @@ toTransliteration(
 </tr>
 </table>
 
+### ALA-LC (modern)
+
+Upcoming
+
 ### BNF
 
 > [!IMPORTANT]
@@ -205,7 +212,7 @@ toTransliteration(
 <table>
 <tr>
 <th>Use</th>
-<th>Description</th>
+<th>Description / **scope**</th>
 <th>Reference</th>
 </tr>
 <tr>
@@ -215,7 +222,7 @@ toTransliteration(
 **`Preset.BNF`**
 
 </td>
-<td>Bibliothèque nationale de France</td>
+<td>Bibliothèque nationale de France / **Ancient Greek**</td>
 <td>
 
 https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
@@ -273,7 +280,7 @@ toTransliteration(
 <table>
 <tr>
 <th>Use</th>
-<th>Description</th>
+<th>Description / **scope**</th>
 </tr>
 <tr>
 <tr>
@@ -282,7 +289,7 @@ toTransliteration(
 **`Preset.ISO`**
 
 </td>
-<td>ISO 843 (1997) &mdash; type 1 (transliteration)</td>
+<td>ISO 843 (1997) &mdash; type 1 (transliteration) / **Classic and Modern Greek**</td>
 </tr>
 <tr>
 <td colspan=3>
