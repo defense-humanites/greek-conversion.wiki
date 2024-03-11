@@ -422,9 +422,21 @@ Find below the expected behavior for each conversion option.
 
 **`boolean`** Removes diacritical marks according to input type.
 
+```ts
+const style = { removeDiacritics: true }
+
+toGreek('anthrōpos', KeyType.TRANSLITERATION, style) // ανθρωπος
+toTransliteration('εὐδαίμων', KeyType.GREEK, style) // eudaimōn
+```
+
 ## `removeExtraWhitespace`
 
 **`boolean`** Removes multiple spaces, multiple line breaks *et cætera*.
+
+```ts
+const style = { removeExtraWhitespace: true }
+toGreek('ICHTHUS     ZŌNTŌN', KeyType.TRANSLITERATION, style) // ἸΧΘΥΣ ΖΩΝΤΩΝ
+```
 
 ## `betaCodeStyle`
 
@@ -435,19 +447,51 @@ Find below the expected behavior for each conversion option.
 
 **`boolean`** Outputs *Thesaurus Linguae Graecae* beta code (`Preset.TLG` is a shortcut for this).
 
+```ts
+const style = { betaCodeStyle: { useTLGStyle: true } }
+
+toBetaCode('Sōkrátēs', KeyType.TRANSLITERATION, style) // *SWKRA/THS
+toBetaCode('O(pli/ths', KeyType.BETA_CODE, style) // *(OPLI/THS
+```
+
 ## `greekStyle`
 
 ### `disableBetaVariant`
 
 **`boolean`** Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-quality typesetting.
 
+```ts
+const style = { greekStyle: { disableBetaVariant: true } }
+toGreek('βιϐλίον', KeyType.GREEK, style) // βιβλίον
+```
+
 ### `useGreekQuestionMark`
 
 **`boolean`** Outputs greek question marks ';' [U+037E] rather than regular semicolons.
 
+```ts
+const style = { greekStyle: { useGreekQuestionMark: true } }
+toGreek('poũ?', KeyType.TRANSLITERATION, style) // ποῦ; (U+037E)
+```
+
 ### `useLunateSigma`
 
+> [!WARNING]
+> This option applies to regular sigmas. So, if you need to accept the entry of lunate sigmas, enable option `additionalChars` with value `AdditionalChar.LUNATE_SIGMA`.
+
 **`boolean`** Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
+
+```ts
+const style = { greekStyle: { useLunateSigma: true } }
+
+toGreek('hágios', KeyType.TRANSLITERATION, style) // ἅγιοϲ
+toGreek('ἅγιος', KeyType.GREEK, style) // ἅγιοϲ
+
+// Illustration of the warning above
+
+toGreek('a(/gios3', KeyType.BETA_CODE, style) // ✗ ἅγιοϲ3
+toGreek('a(/gios3', KeyType.BETA_CODE, { additionalChars: AdditionalChar.LUNATE_SIGMA }) // ✓ ἅγιοϲ
+```
 
 ## `transliterationStyle`
 
@@ -455,10 +499,19 @@ Find below the expected behavior for each conversion option.
 
 **`Coronis` (defaults to: `Coronis.PSILI`)** Takes a `Coronis` enum whose values are `PSILI | APOSTOPHE | NO`.
 
+```ts
+const apostrophe = { transliterationStyle: { setCoronisStyle: Coronis.APOSTROPHE } }
+const disableCoronis = { transliterationStyle: { setCoronisStyle: Coronis.NO } }
+
+toTransliteration('κἀγώ', KeyType.GREEK) // ka̓gṓ
+toTransliteration('κἀγώ', KeyType.GREEK, apostrophe) // ka’gṓ
+toTransliteration('κἀγώ', KeyType.GREEK, disableCoronis) // kagṓ
+```
+
 ### `useCxOverMacron`
 
 > [!WARNING]
-> This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+> This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
 **`boolean`** Alters the mapping so that letters with a macron (like long vowels eta and omega) are written with a circumflex. 
 
@@ -478,7 +531,7 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
-> This option also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+> This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
 **`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
@@ -511,7 +564,7 @@ toTransliteration('polúrrizos', KeyType.TRANSLITERATION, style) // polúrrhizos
 > [!NOTE]
 > See the [additional characters](#additional-characters) section below for the list of additional characters.
 
-**`AdditionalChar[] | AdditionalChar`** Extends the default mapping with additional characters from the `AdditionalChar` enum. The option accept either one value or an array of values. Use `AdditionalChar.ALL` to enable the whole set.
+**`AdditionalChar[] | AdditionalChar`** Extends the default mapping with additional characters from the `AdditionalChar` enum. Use `AdditionalChar.ALL` to enable the whole set.
 
 ```ts
 toGreek('A(/GIOS3', KeyType.BETA_CODE, {
