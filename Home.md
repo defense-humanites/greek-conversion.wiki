@@ -533,6 +533,9 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 > [!WARNING]
 > This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
+> [!NOTE]
+> `lunatesigma_s` requires the lunate sigma to be added to the mapping. e. g. `{ additionalChars: AdditionalChar.LUNATE_SIGMA }
+
 **`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
 ```ts
