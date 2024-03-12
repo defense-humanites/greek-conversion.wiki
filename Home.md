@@ -61,7 +61,7 @@ toBetaCode(
 toGreek(
   'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r, ' +
   'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
-  KeyType.BETA_CODE
+  KeyType.BETA_CODE, Preset.MODERN_BC
 )
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
@@ -127,7 +127,7 @@ toBetaCode(
 toGreek(
   '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R, ' +
   'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
-  KeyType.TLG_BETA_CODE
+  KeyType.TLG_BETA_CODE, Preset.TLG
 )
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
