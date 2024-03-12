@@ -630,7 +630,7 @@ Find below the conversion chart for each available representation of a polytonic
 
 ---
 
-[^1]: Diphthongs are transliterated `U` `u`.
+[^1]: Diphthongs are transliterated `U` `u` unless they carry a diaeresis. If `upsilon_y` is set to `Preset.ISO`, only diphthongs 'au', 'eu' and 'ou' are preserved.
 
 [^2]: Coronides are transliterated `U+0313 ◌̓`.
 
