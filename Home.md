@@ -47,12 +47,21 @@ The library provides a number of presets that follow some of the main conversion
 
 { additionalChars: AdditionalChar.ALL }
 
-// Example
+// Examples
+
+toBetaCode(
+  'Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ, ' +
+  'αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.',
+  KeyType.GREEK, Preset.MODERN_BC
+)
+
+// Outputs: E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,
+// au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.
 
 toGreek(
   'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r, ' +
   'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
-  KeyType.BETA_CODE, Preset.MODERN_BC
+  KeyType.BETA_CODE
 )
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
@@ -104,12 +113,21 @@ https://stephanus.tlg.uci.edu/encoding/quickbeta.pdf
   additionalChars: AdditionalChar.ALL
 }
 
-// Example
+// Examples
+
+toBetaCode(
+  'Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ, ' +
+  'αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.',
+  KeyType.GREEK, Preset.TLG
+)
+
+// Outputs: *)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,
+// AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.
 
 toGreek(
   '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R, ' +
   'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
-  KeyType.BETA_CODE, Preset.TLG
+  KeyType.TLG_BETA_CODE
 )
 
 // Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
@@ -178,7 +196,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
   ]
 }
 
-// Example
+// Examples
 
 toTransliteration(
   'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
@@ -263,7 +281,7 @@ https://kitcat.bnf.fr/consignes-catalogage/translitteration-du-grec
   ]
 }
 
-// Example
+// Examples
 
 toTransliteration(
   'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
@@ -292,6 +310,7 @@ toTransliteration(
 <tr>
 <th>Use</th>
 <th>Description (scope)</th>
+<th>Reference</th>
 </tr>
 <tr>
 <tr>
@@ -303,6 +322,11 @@ toTransliteration(
 <td>
 
 ISO 843 (1997) type 1 (transliteration) (**Ancient and Modern Greek**)
+
+</td>
+<td>
+
+https://transliteration.eki.ee/pdf/Greek.pdf
 
 </td>
 </tr>
@@ -328,7 +352,7 @@ ISO 843 (1997) type 1 (transliteration) (**Ancient and Modern Greek**)
   ]
 }
 
-// Example
+// Examples
 
 toTransliteration(
   'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
@@ -391,7 +415,7 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
   }
 }
 
-// Example
+// Examples
 
 toTransliteration(
   'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
