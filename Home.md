@@ -534,7 +534,7 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 > This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
 > [!NOTE]
-> `lunatesigma_s` requires the lunate sigma to be added to the mapping. e. g. `{ additionalChars: AdditionalChar.LUNATE_SIGMA }
+> `lunatesigma_s` requires the lunate sigma to be added to the mapping. e. g. `{ additionalChars: AdditionalChar.LUNATE_SIGMA }`
 
 **`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
@@ -632,7 +632,7 @@ Find below the conversion chart for each available representation of a polytonic
 
 [^1]: Diphthongs are transliterated `U` `u` unless they carry a diaeresis. If `upsilon_y` is set to `Preset.ISO`, only diphthongs 'au', 'eu' and 'ou' are preserved.
 
-[^2]: Coronides are transliterated `U+0313 ◌̓`.
+[^2]: Coronides are transliterated `U+0313 ◌̓` by default (see the [`setCoronisStyle`](#setCoronisStyle) section).
 
 ## Additional characters
 
