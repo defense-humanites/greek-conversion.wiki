@@ -57,15 +57,6 @@ toBetaCode(
 
 // Outputs: E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,
 // au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.
-
-toGreek(
-  'E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r, ' +
-  'au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.',
-  KeyType.BETA_CODE, Preset.MODERN_BC
-)
-
-// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
-// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
 ```
 
 </td>
@@ -79,6 +70,9 @@ This beta code flavor follows essentially the guidelines defined by the [*Thesau
 2. diacritical marks are always placed after the letter that carries them.
 
 ### TLG
+
+> [!TIP]
+> To input *Thesaurus Linguae Graecae* beta code, you must use the `KeyType` value `TLG_BETA_CODE`.<br>e. g. `toGreek('*QOUKUDI/DHS', KeyType.TLG_BETA_CODE) // Θουκυδίδης`
 
 <table>
 <tr>
@@ -123,15 +117,6 @@ toBetaCode(
 
 // Outputs: *)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,
 // AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.
-
-toGreek(
-  '*)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R, ' +
-  'AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.',
-  KeyType.TLG_BETA_CODE, Preset.TLG
-)
-
-// Outputs: Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ,
-// αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.
 ```
 
 </td>
@@ -500,10 +485,10 @@ toGreek('poũ?', KeyType.TRANSLITERATION, style) // ποῦ; (U+037E)
 
 ### `useLunateSigma`
 
-> [!WARNING]
-> This option applies to regular sigmas. So, if you need to accept the entry of lunate sigmas, enable option `additionalChars` with value `AdditionalChar.LUNATE_SIGMA`.
+> [!TIP]
+> Enabling option `useLunateSigma` automatically adds the lunate sigma to the mapping.
 
-**`boolean`** Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas.
+**`boolean`** Outputs lunate sigmas 'ϲ, Ϲ' rather than regular sigmas (this option applies to regular sigmas).
 
 ```ts
 const style = { greekStyle: { useLunateSigma: true } }
@@ -557,8 +542,8 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 > [!WARNING]
 > This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
-> [!NOTE]
-> `lunatesigma_s` requires the lunate sigma to be added to the mapping. e. g. `{ additionalChars: AdditionalChar.LUNATE_SIGMA }`
+> [!TIP]
+> Enabling option `lunatesigma_s` automatically adds the lunate sigma to the mapping.
 
 **`boolean`** Alters the mapping so that letters named in the left side of the option (beta, eta, etc) match the value given in the right side ('v', 'i', etc).
 
@@ -573,6 +558,15 @@ toTransliteration('barbarós', KeyType.TRANSLITERATION, style) // varvarós
 toGreek('barbarós', KeyType.TRANSLITERATION, style) // ✗ bαρbαρός
 toGreek('varvarós', KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
 toGreek(toTransliteration('barbarós', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
+```
+
+### `gammaNasal_n`
+
+**`boolean`** Outputs 'n' rather than 'g' when a gamma nasal occurs.
+
+```ts
+const style = { transliterationStyle: { gammaNasal_n: true } }
+toTransliteration('ἄγγελος', KeyType.GREEK, style) // ángelos
 ```
 
 ### `rho_rh`
