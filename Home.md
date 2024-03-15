@@ -535,7 +535,7 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
-> These options also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+> These options also affect the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
 > [!TIP]
 > Enabling option `lunatesigma_s` automatically adds the lunate sigma to the mapping.
