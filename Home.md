@@ -495,11 +495,6 @@ const style = { greekStyle: { useLunateSigma: true } }
 
 toGreek('hágios', KeyType.TRANSLITERATION, style) // ἅγιοϲ
 toGreek('ἅγιος', KeyType.GREEK, style) // ἅγιοϲ
-
-// Illustration of the warning above
-
-toGreek('a(/gios3', KeyType.BETA_CODE, style) // ✗ ἅγιοϲ3
-toGreek('a(/gios3', KeyType.BETA_CODE, { additionalChars: AdditionalChar.LUNATE_SIGMA }) // ✓ ἅγιοϲ
 ```
 
 ## `transliterationStyle`
@@ -540,7 +535,7 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 ### `beta_v`, `eta_i`, `xi_ks`, `phi_f`, `chi_kh`, `upsilon_y`, `lunatesigma_s`
 
 > [!WARNING]
-> This option also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
+> These options also affects the input. So, if you convert a transliterated string to another representation, you must either write using the rule described below, or perform a self-conversion first.
 
 > [!TIP]
 > Enabling option `lunatesigma_s` automatically adds the lunate sigma to the mapping.
