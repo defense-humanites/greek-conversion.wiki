@@ -170,6 +170,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 {
   removeDiacritics: true,
   transliterationStyle: {
+    gammaNasal_n: true,
     rho_rh: true,
     upsilon_y: true,
     lunatesigma_s: true
@@ -395,6 +396,7 @@ https://archive.org/details/sblhandbookofsty0000unse_g7i4/
 {
   removeDiacritics: true,
   transliterationStyle: {
+    gammaNasal_n: true,
     rho_rh: true,
     upsilon_y: true
   }
