@@ -547,14 +547,14 @@ toGreek(toTransliteration('Hoplítēs', KeyType.TRANSLITERATION, style), KeyType
 ```ts
 const style = { transliterationStyle: { beta_v: true } }
 
-toTransliteration('βαρϐαρός', KeyType.GREEK, style) // varvarós
-toTransliteration('barbarós', KeyType.TRANSLITERATION, style) // varvarós
+toTransliteration('βάρϐαρος', KeyType.GREEK, style) // várvaros
+toTransliteration('bárbaros', KeyType.TRANSLITERATION, style) // várvaros
 
 // Illustration of the warning above
 
-toGreek('barbarós', KeyType.TRANSLITERATION, style) // ✗ bαρbαρός
-toGreek('varvarós', KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
-toGreek(toTransliteration('barbarós', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ βαρϐαρός
+toGreek('bárbaros', KeyType.TRANSLITERATION, style) // ✗ bάρbαρος
+toGreek('várvaros', KeyType.TRANSLITERATION, style) // ✓ βάρϐαρος
+toGreek(toTransliteration('bárbaros', KeyType.TRANSLITERATION, style), KeyType.TRANSLITERATION, style) // ✓ βάρϐαρος
 ```
 
 ### `gammaNasal_n`
