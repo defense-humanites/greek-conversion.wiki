@@ -208,7 +208,7 @@ toTransliteration(
 ### ALA-LC (modern)
 
 > [!NOTE]
-> The same limitations as the [ALA-LC](#ala-lc) preset for Ancient and Medieval Greek apply its the modern variant.
+> The same limitations as the [ALA-LC](#ala-lc) preset for Ancient and Medieval Greek apply its modern variant.
 
 <table>
 <tr>
