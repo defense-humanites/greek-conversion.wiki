@@ -451,6 +451,15 @@ toGreek('ICHTHUS     ZŌNTŌN', KeyType.TRANSLITERATION, style) // ἸΧΘΥΣ �
 
 ## `betaCodeStyle`
 
+### `skipSanitization`
+
+**`boolean`** Prevents the deletion of non-beta code characters during the normalization process.
+
+```ts
+const style = { betaCodeStyle: { skipSanitization: true } }
+toBetaCode('*TO\ ZW=|ON <τὸ ζῷον>', KeyType.TLG_BETA_CODE, style) // To\ zw=|on <τὸ ζῷον>
+```
+
 ### `useTLGStyle`
 
 > [!TIP]
@@ -467,12 +476,12 @@ toBetaCode('O(pli/ths', KeyType.BETA_CODE, style) // *(OPLI/THS
 
 ## `greekStyle`
 
-### `disableBetaVariant`
+### `useBetaVariant`
 
-**`boolean`** Disables the typographic variant 'ϐ' [U+03D0] which is employed in some high-quality typesetting.
+**`boolean`** Use the typographic variant 'ϐ' [U+03D0] within a word. This is employed in some high-quality typesetting.
 
 ```ts
-const style = { greekStyle: { disableBetaVariant: true } }
+const style = { greekStyle: { useBetaVariant: true } }
 toGreek('βιϐλίον', KeyType.GREEK, style) // βιβλίον
 ```
 
