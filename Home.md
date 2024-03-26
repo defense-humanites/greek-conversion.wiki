@@ -170,7 +170,7 @@ https://www.loc.gov/catdir/cpso/romanization/greek.pdf
 {
   removeDiacritics: true,
   transliterationStyle: {
-    gammaNasal_n: true,
+    gammaNasal_n: Preset.ALA_LC,
     rho_rh: true,
     upsilon_y: true,
     lunatesigma_s: true
@@ -207,7 +207,75 @@ toTransliteration(
 
 ### ALA-LC (modern)
 
-Upcoming (planned for **v0.14**).
+<table>
+<tr>
+<th>Use</th>
+<th>Description (scope)</th>
+<th>Reference</th>
+</tr>
+<tr>
+<tr>
+<td>
+
+**`Preset.ALA_LC_MODERN`**
+
+</td>
+<td>
+
+American Library Association – Library of Congress (**Modern Greek, after 1453**)
+
+</td>
+<td>
+
+https://www.loc.gov/catdir/cpso/romanization/greek.pdf
+
+</td>
+</tr>
+<tr>
+<td colspan=3>
+
+```ts
+// Corresponding `IConversionOptions`
+
+{
+  removeDiacritics: true,
+  transliterationStyle: {
+    beta_v: true,
+    gammaNasal_n: Preset.ALA_LC,
+    muPi_b: true,
+    nuTau_d: true,
+    upsilon_y: true,
+    lunatesigma_s: true
+  },
+  additionalChars: [
+    AdditionalChar.DIGAMMA,
+    AdditionalChar.ARCHAIC_KOPPA,
+    AdditionalChar.LUNATE_SIGMA
+  ]
+}
+
+// Examples
+
+toTransliteration(
+  'Ὧν ἡ σοφία παρασκευάζεται εἰς τὴν τοῦ ὅλου βίου ' +
+  'μακαριότητα πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.',
+  KeyType.GREEK, Preset.ALA_LC_MODERN
+)
+
+// Outputs: Hōn hē sophia paraskeuazetai eis tēn tou holou viou
+// makariotēta poly megiston estin hē tēs philias ktēsis.
+
+toTransliteration(
+  'Λασκαρίνα Μπουμπουλίνα',
+  KeyType.GREEK, Preset.ALA_LC_MODERN
+)
+
+// Outputs: Laskarina Boumpoulina
+```
+
+</td>
+</tr>
+</table>
 
 ### BNF (adapted)
 
