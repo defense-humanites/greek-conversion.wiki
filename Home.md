@@ -13,7 +13,7 @@ The library provides a number of presets that follow some of the main conversion
 > [!NOTE]
 > Only a subset of the large *Thesaurus Linguae Graecae* character set (1000+), including the `Greek Alphabet` and parts of `Additional Punctuation and Characters` & `Additional Characters` sections, is implemented (see the [conversion chart](#conversion-chart)).
 
-### Modern beta code
+### Simple beta code
 
 <table>
 <tr>
@@ -25,12 +25,12 @@ The library provides a number of presets that follow some of the main conversion
 <tr>
 <td>
 
-**`Preset.MODERN_BC`**
+**`Preset.SIMPLE_BC`**
 
 </td>
 <td>
 
-`greek-conversion`'s own modernized beta code defines a beta code flavor that aims to be easier to write than the canonical one.
+A simplified beta code style that aims to be easier to write than the canonical one.
 
 </td>
 <td>
@@ -52,7 +52,7 @@ The library provides a number of presets that follow some of the main conversion
 toBetaCode(
   'Ἐκεῖναι μὲν δὴ φυσικῆς μετὰ κινήσεως γάρ, ' +
   'αὕτη δὲ ἑτέρας, εἰ μηδεμία αὐτοῖς ἀρχὴ κοινή.',
-  KeyType.GREEK, Preset.MODERN_BC
+  KeyType.GREEK, Preset.SIMPLE_BC
 )
 
 // Outputs: E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,
@@ -128,7 +128,7 @@ toBetaCode(
 ### ALA-LC
 
 > [!TIP]
-> See [ALA-LC (modern)](#ala-lc-modern) for modern Greek.
+> See [ALA-LC (modern)](#ala-lc-modern) for Modern Greek.
 
 > [!NOTE]
 > The current implementation doesn't:
@@ -209,10 +209,10 @@ toTransliteration(
 
 Upcoming (planned for **v0.14**).
 
-### BNF
+### BNF (adapted)
 
 > [!TIP]
-> You should use the [ISO 843 (1997)](#iso-843-1997) preset for modern Greek.
+> You should use the [ISO 843 (1997)](#iso-843-1997) preset for Modern Greek.
 
 > [!IMPORTANT]
 > This implementation uses the alternative forms for Ancient Greek (see reference, rule 2. n. 1). While the reference defines an 'ISO form' and a 'reference form', this implementation returns a unique form.
@@ -230,7 +230,7 @@ Upcoming (planned for **v0.14**).
 <tr>
 <td>
 
-**`Preset.BNF`**
+**`Preset.BNF_ADAPTED`**
 
 </td>
 <td>
