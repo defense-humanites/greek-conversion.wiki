@@ -508,6 +508,17 @@ toGreek('hágios', KeyType.TRANSLITERATION, style) // ἅγιοϲ
 toGreek('ἅγιος', KeyType.GREEK, style) // ἅγιοϲ
 ```
 
+### `useMonotonicOrthography`
+
+**`boolean`** Outputs monotonic accents (tonos, diaeresis) only.
+
+```ts
+const style = { greekStyle: { useMonotonicOrthography: true } }
+
+toGreek('kalòs ka̓gathós', KeyType.TRANSLITERATION, style) // καλος καγαθός
+toGreek('Ἄϊδα', KeyType.GREEK, style) // Άϊδα
+```
+
 ## `transliterationStyle`
 
 ### `setCoronisStyle`
@@ -573,6 +584,27 @@ toGreek(toTransliteration('bárbaros', KeyType.TRANSLITERATION, style), KeyType.
 ```ts
 const style = { transliterationStyle: { gammaNasal_n: true } }
 toTransliteration('ἄγγελος', KeyType.GREEK, style) // ángelos
+```
+
+### `muPi_b`
+
+> [!TIP]
+> Best used in conjunction with `beta_v`, to avoid the letter 'b' being ambiguous.
+
+**`boolean`** Outputs 'b' rather than 'mp' at the beginning of a word.
+
+```ts
+const style = { transliterationStyle: { muPi_b: true } }
+toTransliteration('Γεώργιος Μπαμπινιώτης', KeyType.GREEK, style) // Geṓrgios Bampiniṓtēs
+```
+
+### `nuTau_d`
+
+**`boolean`** Outputs 'd̲' [U+0064, U+0332] rather than 'nt' at the beginning of a word.
+
+```ts
+const style = { transliterationStyle: { nuTau_d: true } }
+toTransliteration('Ντμίτρι', KeyType.GREEK, style) // D̲mitri
 ```
 
 ### `rho_rh`
