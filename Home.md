@@ -133,7 +133,7 @@ toBetaCode(
 > [!NOTE]
 > The current implementation doesn't:
 > - support rules that are not governed by a predictable law:
->   1. add transliterated rough breathings on vowels if they're not explicitly indicated (such as in all caps strings);
+>   1. add transliterated rough breathings ('h') if they're not explicitly indicated (such as in all caps strings);
 >   2. remove iota adscript occurrences (generally undifferentiated from the 'Greek Small Letter Iota');
 > - transliterate greek numerals (planned for **v0.15** - see [#5](https://github.com/antoineboquet/greek-conversion/issues/5)).
 
@@ -206,6 +206,9 @@ toTransliteration(
 </table>
 
 ### ALA-LC (modern)
+
+> [!NOTE]
+> The same limitations as the [ALA-LC](#ala-lc) preset for Ancient and Medieval Greek apply its the modern variant.
 
 <table>
 <tr>
