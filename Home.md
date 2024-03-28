@@ -55,8 +55,8 @@ toBetaCode(
   KeyType.GREEK, Preset.SIMPLE_BC
 )
 
-// Outputs: E)kei=nai me\\n dh\\ fusikh=s meta\\ kinh/sews ga/r,
-// au(/th de\\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\\ koinh/.
+// Outputs: E)kei=nai me\n dh\ fusikh=s meta\ kinh/sews ga/r,
+// au(/th de\ e(te/ras, ei) mhdemi/a au)toi=s a)rxh\ koinh/.
 ```
 
 </td>
@@ -115,8 +115,8 @@ toBetaCode(
   KeyType.GREEK, Preset.TLG
 )
 
-// Outputs: *)EKEI=NAI MEDH FUSIKH=S META KINH/SEWS GA/R,
-// AU(/TH DE E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH KOINH/.
+// Outputs: *)EKEI=NAI ME\N DH\ FUSIKH=S META\ KINH/SEWS GA/R,
+// AU(/TH DE\ E(TE/RAS, EI) MHDEMI/A AU)TOI=S A)RXH\ KOINH/.
 ```
 
 </td>
