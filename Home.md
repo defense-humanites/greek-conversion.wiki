@@ -1,5 +1,5 @@
 > [!WARNING]
-> This document applies to the `legacy` branch, covering the released `0.x.x` versions. For the pre-`1.0.0` versions, which break backward compatibility, please refer to the [/docs](https://github.com/antoineboquet/greek-conversion/tree/main/docs) folder included with the code.
+> This document applies to the `legacy` branch, covering the released `0.x.x` versions. For the pre-`1.0.0` versions, which break backward compatibility, please refer to the [/docs](https://github.com/defense-humanites/greek-conversion/tree/main/docs) folder included with the code.
 
 # Summary
 
